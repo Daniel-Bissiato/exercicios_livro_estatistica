@@ -1,0 +1,2181 @@
+nome_jogador,time,ano,gols_marcados,faltas_cometidas,cartoes_amarelos,cartoes_vermelhos
+Joao,Corinthians,2018,10,15,3,1
+Pedro,Corinthians,2019,8,20,5,2
+Carlos,Corinthians,2020,12,18,4,1
+Lucas,Corinthians,2021,9,22,6,3
+Rafael,Corinthians,2022,11,17,2,1
+Marcos,Palmeiras,2018,14,12,2,0
+Bruno,Palmeiras,2019,13,14,3,1
+Felipe,Palmeiras,2020,15,16,4,1
+Diego,Palmeiras,2021,10,19,5,2
+Andre,Palmeiras,2022,12,15,3,1
+Leo,Santos,2018,7,10,2,0
+Gustavo,Santos,2019,9,13,3,1
+Thiago,Santos,2020,8,11,2,0
+Henrique,Santos,2021,10,14,3,1
+Mateus,Santos,2022,11,12,2,0
+Paulo,Sao Paulo,2018,6,18,4,1
+Vitor,Sao Paulo,2019,7,20,5,2
+Renato,Sao Paulo,2020,9,17,3,1
+Eduardo,Sao Paulo,2021,8,19,4,1
+Caio,Sao Paulo,2022,10,16,3,0
+Joao Silva,Corinthians,2015,2,31,3,1
+Pedro Ferreira,Corinthians,2015,16,34,7,0
+Carlos Araujo,Corinthians,2015,8,6,9,1
+Lucas Souza,Corinthians,2015,1,32,8,1
+Rafael Rodrigues,Corinthians,2015,18,29,5,0
+Marcos Barbosa,Corinthians,2015,21,30,9,0
+Bruno Oliveira,Corinthians,2015,4,25,2,0
+Felipe Lima,Corinthians,2015,15,15,8,1
+Diego Nascimento,Corinthians,2015,22,29,0,0
+Andre Costa,Corinthians,2015,14,17,9,0
+Leo Gomes,Corinthians,2015,16,27,1,0
+Gustavo Moreira,Corinthians,2015,1,5,9,0
+Thiago Santos,Corinthians,2015,14,13,4,1
+Henrique Ribeiro,Corinthians,2015,11,11,0,0
+Mateus Mendes,Corinthians,2015,4,30,7,0
+Paulo Pereira,Corinthians,2015,15,31,6,0
+Vitor Carvalho,Corinthians,2015,17,3,1,0
+Renato Cardoso,Corinthians,2015,21,14,3,0
+Lucas Silva,Corinthians,2016,4,26,3,1
+Rafael Ferreira,Corinthians,2016,16,28,4,0
+Marcos Araujo,Corinthians,2016,16,10,2,1
+Bruno Souza,Corinthians,2016,5,3,4,0
+Felipe Rodrigues,Corinthians,2016,18,34,7,0
+Diego Barbosa,Corinthians,2016,4,15,7,0
+Andre Oliveira,Corinthians,2016,14,10,0,0
+Leo Lima,Corinthians,2016,3,10,2,0
+Gustavo Nascimento,Corinthians,2016,8,11,7,0
+Thiago Costa,Corinthians,2016,6,29,6,0
+Henrique Gomes,Corinthians,2016,2,29,3,0
+Mateus Moreira,Corinthians,2016,21,33,3,0
+Paulo Santos,Corinthians,2016,15,15,10,0
+Vitor Ribeiro,Corinthians,2016,11,13,1,0
+Renato Mendes,Corinthians,2016,18,19,9,0
+Eduardo Pereira,Corinthians,2016,5,12,7,1
+Caio Carvalho,Corinthians,2016,6,19,10,0
+Gabriel Cardoso,Corinthians,2016,13,5,5,0
+Bruno Silva,Corinthians,2017,17,22,0,1
+Felipe Ferreira,Corinthians,2017,17,20,7,1
+Diego Araujo,Corinthians,2017,17,22,8,0
+Andre Souza,Corinthians,2017,6,23,2,0
+Leo Rodrigues,Corinthians,2017,13,33,2,1
+Gustavo Barbosa,Corinthians,2017,12,32,5,0
+Thiago Oliveira,Corinthians,2017,21,34,2,0
+Henrique Lima,Corinthians,2017,19,5,6,0
+Mateus Nascimento,Corinthians,2017,2,23,0,0
+Paulo Costa,Corinthians,2017,10,11,2,0
+Vitor Gomes,Corinthians,2017,13,20,7,1
+Renato Moreira,Corinthians,2017,6,20,2,1
+Eduardo Santos,Corinthians,2017,5,28,7,0
+Caio Ribeiro,Corinthians,2017,5,23,0,0
+Gabriel Mendes,Corinthians,2017,0,23,8,1
+Arthur Pereira,Corinthians,2017,1,16,1,0
+Bernardo Carvalho,Corinthians,2017,10,30,8,1
+Davi Cardoso,Corinthians,2017,12,29,4,1
+Andre Silva,Corinthians,2018,14,7,4,2
+Leo Ferreira,Corinthians,2018,2,9,7,0
+Gustavo Araujo,Corinthians,2018,5,24,3,1
+Thiago Souza,Corinthians,2018,6,24,5,0
+Henrique Rodrigues,Corinthians,2018,0,22,2,0
+Mateus Barbosa,Corinthians,2018,0,19,1,0
+Paulo Oliveira,Corinthians,2018,18,19,7,2
+Vitor Lima,Corinthians,2018,9,5,7,0
+Renato Nascimento,Corinthians,2018,6,8,8,1
+Eduardo Costa,Corinthians,2018,0,35,1,0
+Caio Gomes,Corinthians,2018,0,20,3,0
+Gabriel Moreira,Corinthians,2018,0,19,7,0
+Arthur Santos,Corinthians,2018,2,7,1,0
+Bernardo Ribeiro,Corinthians,2018,15,16,10,1
+Davi Mendes,Corinthians,2018,11,18,0,0
+Enzo Pereira,Corinthians,2018,11,5,9,0
+Heitor Carvalho,Corinthians,2018,8,32,1,0
+Murilo Cardoso,Corinthians,2018,21,12,4,1
+Thiago Silva,Corinthians,2019,18,16,8,0
+Henrique Ferreira,Corinthians,2019,11,15,5,0
+Mateus Araujo,Corinthians,2019,18,29,0,1
+Paulo Souza,Corinthians,2019,7,14,4,1
+Vitor Rodrigues,Corinthians,2019,20,35,3,0
+Renato Barbosa,Corinthians,2019,1,19,8,1
+Eduardo Oliveira,Corinthians,2019,4,35,5,0
+Caio Lima,Corinthians,2019,18,12,0,0
+Gabriel Nascimento,Corinthians,2019,11,19,5,2
+Arthur Costa,Corinthians,2019,19,29,2,2
+Bernardo Gomes,Corinthians,2019,15,25,5,0
+Davi Moreira,Corinthians,2019,6,25,0,0
+Enzo Santos,Corinthians,2019,21,19,4,1
+Heitor Ribeiro,Corinthians,2019,13,11,1,1
+Murilo Mendes,Corinthians,2019,17,7,8,2
+Nicolas Pereira,Corinthians,2019,19,4,1,1
+Samuel Carvalho,Corinthians,2019,13,26,4,0
+Vinicius Cardoso,Corinthians,2019,17,4,10,0
+Paulo Silva,Corinthians,2020,5,29,0,0
+Vitor Ferreira,Corinthians,2020,19,17,3,0
+Renato Araujo,Corinthians,2020,4,17,4,2
+Eduardo Souza,Corinthians,2020,16,12,9,1
+Caio Rodrigues,Corinthians,2020,12,24,9,0
+Gabriel Barbosa,Corinthians,2020,7,12,4,2
+Arthur Oliveira,Corinthians,2020,4,13,10,0
+Bernardo Lima,Corinthians,2020,18,6,4,3
+Davi Nascimento,Corinthians,2020,6,31,5,0
+Enzo Costa,Corinthians,2020,2,35,9,0
+Heitor Gomes,Corinthians,2020,13,25,8,0
+Murilo Moreira,Corinthians,2020,7,6,1,1
+Nicolas Santos,Corinthians,2020,17,25,0,0
+Samuel Ribeiro,Corinthians,2020,11,19,8,0
+Vinicius Mendes,Corinthians,2020,3,28,0,1
+Joao Pereira,Corinthians,2020,3,30,3,0
+Pedro Carvalho,Corinthians,2020,21,4,0,0
+Carlos Cardoso,Corinthians,2020,21,21,10,0
+Eduardo Silva,Corinthians,2021,17,22,6,0
+Caio Ferreira,Corinthians,2021,20,13,9,0
+Gabriel Araujo,Corinthians,2021,5,30,3,0
+Arthur Souza,Corinthians,2021,18,25,7,1
+Bernardo Rodrigues,Corinthians,2021,15,28,4,0
+Davi Barbosa,Corinthians,2021,0,35,9,1
+Enzo Oliveira,Corinthians,2021,19,7,8,0
+Heitor Lima,Corinthians,2021,14,25,3,1
+Murilo Nascimento,Corinthians,2021,15,5,3,0
+Nicolas Costa,Corinthians,2021,22,35,7,0
+Samuel Gomes,Corinthians,2021,2,15,0,2
+Vinicius Moreira,Corinthians,2021,10,5,8,1
+Joao Santos,Corinthians,2021,5,23,2,1
+Pedro Ribeiro,Corinthians,2021,20,24,6,0
+Carlos Mendes,Corinthians,2021,13,10,8,1
+Lucas Pereira,Corinthians,2021,22,16,1,1
+Rafael Carvalho,Corinthians,2021,0,24,2,1
+Marcos Cardoso,Corinthians,2021,16,11,1,0
+Arthur Silva,Corinthians,2022,5,12,2,0
+Bernardo Ferreira,Corinthians,2022,0,8,1,1
+Davi Araujo,Corinthians,2022,10,5,8,0
+Enzo Souza,Corinthians,2022,20,22,9,0
+Heitor Rodrigues,Corinthians,2022,20,25,3,1
+Murilo Barbosa,Corinthians,2022,1,10,4,1
+Nicolas Oliveira,Corinthians,2022,0,33,2,0
+Samuel Lima,Corinthians,2022,13,18,6,0
+Vinicius Nascimento,Corinthians,2022,20,9,4,0
+Joao Costa,Corinthians,2022,3,22,6,0
+Pedro Gomes,Corinthians,2022,21,27,4,0
+Carlos Moreira,Corinthians,2022,17,17,3,0
+Lucas Santos,Corinthians,2022,11,21,4,0
+Rafael Ribeiro,Corinthians,2022,0,28,1,0
+Marcos Mendes,Corinthians,2022,0,34,2,0
+Bruno Pereira,Corinthians,2022,9,20,10,0
+Felipe Carvalho,Corinthians,2022,13,9,2,0
+Diego Cardoso,Corinthians,2022,11,29,2,0
+Enzo Silva,Corinthians,2023,18,22,10,0
+Heitor Ferreira,Corinthians,2023,16,6,0,0
+Murilo Araujo,Corinthians,2023,14,17,3,3
+Nicolas Souza,Corinthians,2023,5,22,10,1
+Samuel Rodrigues,Corinthians,2023,17,4,0,0
+Vinicius Barbosa,Corinthians,2023,7,21,8,0
+Joao Oliveira,Corinthians,2023,0,16,4,1
+Pedro Lima,Corinthians,2023,19,25,1,0
+Carlos Nascimento,Corinthians,2023,12,28,8,1
+Lucas Costa,Corinthians,2023,10,14,8,0
+Rafael Gomes,Corinthians,2023,8,32,3,0
+Marcos Moreira,Corinthians,2023,2,6,1,0
+Bruno Santos,Corinthians,2023,16,20,2,0
+Felipe Ribeiro,Corinthians,2023,6,18,3,0
+Diego Mendes,Corinthians,2023,1,31,2,2
+Andre Pereira,Corinthians,2023,21,7,4,0
+Leo Carvalho,Corinthians,2023,11,16,10,1
+Gustavo Cardoso,Corinthians,2023,4,16,8,2
+Nicolas Silva,Corinthians,2024,18,27,10,1
+Samuel Ferreira,Corinthians,2024,14,31,9,0
+Vinicius Araujo,Corinthians,2024,15,22,4,1
+Joao Souza,Corinthians,2024,4,22,10,0
+Pedro Rodrigues,Corinthians,2024,18,6,0,1
+Carlos Barbosa,Corinthians,2024,2,21,1,0
+Lucas Oliveira,Corinthians,2024,21,19,5,0
+Rafael Lima,Corinthians,2024,13,26,1,0
+Marcos Nascimento,Corinthians,2024,14,13,6,0
+Bruno Costa,Corinthians,2024,16,9,2,0
+Felipe Gomes,Corinthians,2024,14,4,6,0
+Diego Moreira,Corinthians,2024,11,11,2,0
+Andre Santos,Corinthians,2024,8,16,7,0
+Leo Ribeiro,Corinthians,2024,10,28,10,1
+Gustavo Mendes,Corinthians,2024,22,6,7,0
+Thiago Pereira,Corinthians,2024,15,19,4,1
+Henrique Carvalho,Corinthians,2024,10,9,3,2
+Mateus Cardoso,Corinthians,2024,0,8,9,1
+Joao Costa,Palmeiras,2015,0,24,6,0
+Pedro Gomes,Palmeiras,2015,6,23,2,0
+Carlos Moreira,Palmeiras,2015,12,18,4,0
+Lucas Santos,Palmeiras,2015,9,10,7,1
+Rafael Ribeiro,Palmeiras,2015,7,5,10,1
+Marcos Mendes,Palmeiras,2015,17,16,6,0
+Bruno Pereira,Palmeiras,2015,11,23,2,0
+Felipe Carvalho,Palmeiras,2015,20,4,8,0
+Diego Cardoso,Palmeiras,2015,12,4,3,0
+Andre Almeida,Palmeiras,2015,8,33,6,0
+Leo Martins,Palmeiras,2015,10,15,6,2
+Gustavo Silva,Palmeiras,2015,16,30,4,0
+Thiago Ferreira,Palmeiras,2015,21,15,10,1
+Henrique Araujo,Palmeiras,2015,3,17,6,0
+Mateus Souza,Palmeiras,2015,17,18,6,0
+Paulo Rodrigues,Palmeiras,2015,7,10,7,0
+Vitor Barbosa,Palmeiras,2015,7,29,10,0
+Renato Oliveira,Palmeiras,2015,3,26,2,0
+Lucas Costa,Palmeiras,2016,8,13,0,1
+Rafael Gomes,Palmeiras,2016,13,6,3,1
+Marcos Moreira,Palmeiras,2016,5,29,10,1
+Bruno Santos,Palmeiras,2016,15,13,10,0
+Felipe Ribeiro,Palmeiras,2016,16,29,6,2
+Diego Mendes,Palmeiras,2016,17,5,1,1
+Andre Pereira,Palmeiras,2016,8,14,9,0
+Leo Carvalho,Palmeiras,2016,1,10,9,1
+Gustavo Cardoso,Palmeiras,2016,20,13,0,0
+Thiago Almeida,Palmeiras,2016,18,11,5,0
+Henrique Martins,Palmeiras,2016,6,22,6,2
+Mateus Silva,Palmeiras,2016,5,5,7,1
+Paulo Ferreira,Palmeiras,2016,15,19,3,1
+Vitor Araujo,Palmeiras,2016,13,27,9,2
+Renato Souza,Palmeiras,2016,9,34,6,1
+Eduardo Rodrigues,Palmeiras,2016,10,18,10,1
+Caio Barbosa,Palmeiras,2016,5,21,6,2
+Gabriel Oliveira,Palmeiras,2016,15,14,10,1
+Bruno Costa,Palmeiras,2017,2,26,6,0
+Felipe Gomes,Palmeiras,2017,12,10,0,0
+Diego Moreira,Palmeiras,2017,1,6,8,0
+Andre Santos,Palmeiras,2017,13,11,10,0
+Leo Ribeiro,Palmeiras,2017,13,21,2,2
+Gustavo Mendes,Palmeiras,2017,1,10,7,1
+Thiago Pereira,Palmeiras,2017,9,27,2,0
+Henrique Carvalho,Palmeiras,2017,17,20,7,1
+Mateus Cardoso,Palmeiras,2017,13,7,4,2
+Paulo Almeida,Palmeiras,2017,9,26,6,0
+Vitor Martins,Palmeiras,2017,14,8,2,0
+Renato Silva,Palmeiras,2017,2,16,4,0
+Eduardo Ferreira,Palmeiras,2017,20,33,8,0
+Caio Araujo,Palmeiras,2017,9,4,1,2
+Gabriel Souza,Palmeiras,2017,16,34,8,0
+Arthur Rodrigues,Palmeiras,2017,7,16,8,0
+Bernardo Barbosa,Palmeiras,2017,16,29,5,1
+Davi Oliveira,Palmeiras,2017,6,11,3,0
+Andre Costa,Palmeiras,2018,12,29,0,0
+Leo Gomes,Palmeiras,2018,16,10,7,0
+Gustavo Moreira,Palmeiras,2018,11,18,4,2
+Thiago Santos,Palmeiras,2018,3,28,3,0
+Henrique Ribeiro,Palmeiras,2018,1,28,10,0
+Mateus Mendes,Palmeiras,2018,8,15,6,0
+Paulo Pereira,Palmeiras,2018,4,23,8,1
+Vitor Carvalho,Palmeiras,2018,19,11,8,1
+Renato Cardoso,Palmeiras,2018,2,25,0,0
+Eduardo Almeida,Palmeiras,2018,3,12,0,0
+Caio Martins,Palmeiras,2018,19,19,7,0
+Gabriel Silva,Palmeiras,2018,7,7,4,0
+Arthur Ferreira,Palmeiras,2018,14,29,1,1
+Bernardo Araujo,Palmeiras,2018,2,34,1,1
+Davi Souza,Palmeiras,2018,22,31,7,0
+Enzo Rodrigues,Palmeiras,2018,6,29,10,0
+Heitor Barbosa,Palmeiras,2018,18,16,2,0
+Murilo Oliveira,Palmeiras,2018,21,27,7,1
+Thiago Costa,Palmeiras,2019,14,22,1,0
+Henrique Gomes,Palmeiras,2019,8,22,1,0
+Mateus Moreira,Palmeiras,2019,5,15,3,0
+Paulo Santos,Palmeiras,2019,16,33,0,1
+Vitor Ribeiro,Palmeiras,2019,11,32,10,2
+Renato Mendes,Palmeiras,2019,8,28,7,1
+Eduardo Pereira,Palmeiras,2019,7,27,8,1
+Caio Carvalho,Palmeiras,2019,6,13,4,1
+Gabriel Cardoso,Palmeiras,2019,14,35,0,1
+Arthur Almeida,Palmeiras,2019,15,11,0,0
+Bernardo Martins,Palmeiras,2019,3,31,6,0
+Davi Silva,Palmeiras,2019,12,24,2,0
+Enzo Ferreira,Palmeiras,2019,5,5,8,2
+Heitor Araujo,Palmeiras,2019,5,6,4,0
+Murilo Souza,Palmeiras,2019,8,25,3,0
+Nicolas Rodrigues,Palmeiras,2019,17,7,2,3
+Samuel Barbosa,Palmeiras,2019,16,24,3,1
+Vinicius Oliveira,Palmeiras,2019,20,28,4,2
+Paulo Costa,Palmeiras,2020,21,19,3,0
+Vitor Gomes,Palmeiras,2020,0,28,5,1
+Renato Moreira,Palmeiras,2020,0,18,0,0
+Eduardo Santos,Palmeiras,2020,14,33,10,1
+Caio Ribeiro,Palmeiras,2020,6,5,4,1
+Gabriel Mendes,Palmeiras,2020,21,14,2,0
+Arthur Pereira,Palmeiras,2020,14,21,8,2
+Bernardo Carvalho,Palmeiras,2020,14,13,10,0
+Davi Cardoso,Palmeiras,2020,1,4,0,0
+Enzo Almeida,Palmeiras,2020,13,35,7,0
+Heitor Martins,Palmeiras,2020,20,31,6,0
+Murilo Silva,Palmeiras,2020,21,32,8,0
+Nicolas Ferreira,Palmeiras,2020,9,18,1,1
+Samuel Araujo,Palmeiras,2020,0,8,7,1
+Vinicius Souza,Palmeiras,2020,10,19,7,0
+Joao Rodrigues,Palmeiras,2020,22,5,3,0
+Pedro Barbosa,Palmeiras,2020,6,13,1,2
+Carlos Oliveira,Palmeiras,2020,17,34,5,0
+Eduardo Costa,Palmeiras,2021,0,18,4,0
+Caio Gomes,Palmeiras,2021,18,9,9,1
+Gabriel Moreira,Palmeiras,2021,4,14,2,0
+Arthur Santos,Palmeiras,2021,2,35,3,0
+Bernardo Ribeiro,Palmeiras,2021,21,27,8,0
+Davi Mendes,Palmeiras,2021,22,23,2,1
+Enzo Pereira,Palmeiras,2021,16,22,10,0
+Heitor Carvalho,Palmeiras,2021,4,10,7,0
+Murilo Cardoso,Palmeiras,2021,3,14,1,0
+Nicolas Almeida,Palmeiras,2021,14,35,1,0
+Samuel Martins,Palmeiras,2021,19,20,6,2
+Vinicius Silva,Palmeiras,2021,0,10,3,1
+Joao Ferreira,Palmeiras,2021,22,29,7,0
+Pedro Araujo,Palmeiras,2021,4,25,6,1
+Carlos Souza,Palmeiras,2021,11,20,9,1
+Lucas Rodrigues,Palmeiras,2021,2,30,8,0
+Rafael Barbosa,Palmeiras,2021,7,13,7,0
+Marcos Oliveira,Palmeiras,2021,14,26,3,0
+Arthur Costa,Palmeiras,2022,3,34,2,1
+Bernardo Gomes,Palmeiras,2022,17,4,0,0
+Davi Moreira,Palmeiras,2022,12,32,0,0
+Enzo Santos,Palmeiras,2022,3,35,0,0
+Heitor Ribeiro,Palmeiras,2022,1,23,1,3
+Murilo Mendes,Palmeiras,2022,8,34,1,1
+Nicolas Pereira,Palmeiras,2022,16,4,10,0
+Samuel Carvalho,Palmeiras,2022,15,32,7,0
+Vinicius Cardoso,Palmeiras,2022,14,10,8,0
+Joao Almeida,Palmeiras,2022,8,29,1,0
+Pedro Martins,Palmeiras,2022,12,16,9,0
+Carlos Silva,Palmeiras,2022,2,35,3,0
+Lucas Ferreira,Palmeiras,2022,1,32,7,0
+Rafael Araujo,Palmeiras,2022,18,10,4,1
+Marcos Souza,Palmeiras,2022,7,24,2,0
+Bruno Rodrigues,Palmeiras,2022,12,34,5,0
+Felipe Barbosa,Palmeiras,2022,10,19,5,0
+Diego Oliveira,Palmeiras,2022,16,15,0,0
+Enzo Costa,Palmeiras,2023,20,32,1,1
+Heitor Gomes,Palmeiras,2023,1,17,3,1
+Murilo Moreira,Palmeiras,2023,20,26,10,0
+Nicolas Santos,Palmeiras,2023,13,8,3,2
+Samuel Ribeiro,Palmeiras,2023,14,8,6,0
+Vinicius Mendes,Palmeiras,2023,20,26,1,0
+Joao Pereira,Palmeiras,2023,11,14,10,2
+Pedro Carvalho,Palmeiras,2023,10,18,0,0
+Carlos Cardoso,Palmeiras,2023,13,8,8,2
+Lucas Almeida,Palmeiras,2023,17,3,4,1
+Rafael Martins,Palmeiras,2023,7,8,8,0
+Marcos Silva,Palmeiras,2023,19,7,9,1
+Bruno Ferreira,Palmeiras,2023,7,20,1,0
+Felipe Araujo,Palmeiras,2023,1,7,7,2
+Diego Souza,Palmeiras,2023,12,5,9,2
+Andre Rodrigues,Palmeiras,2023,15,17,7,1
+Leo Barbosa,Palmeiras,2023,21,22,0,1
+Gustavo Oliveira,Palmeiras,2023,14,6,10,0
+Nicolas Costa,Palmeiras,2024,13,15,9,1
+Samuel Gomes,Palmeiras,2024,22,16,6,0
+Vinicius Moreira,Palmeiras,2024,3,9,1,0
+Joao Santos,Palmeiras,2024,3,33,8,1
+Pedro Ribeiro,Palmeiras,2024,0,18,6,0
+Carlos Mendes,Palmeiras,2024,16,32,2,0
+Lucas Pereira,Palmeiras,2024,7,26,7,0
+Rafael Carvalho,Palmeiras,2024,8,8,4,0
+Marcos Cardoso,Palmeiras,2024,1,35,4,2
+Bruno Almeida,Palmeiras,2024,15,20,8,0
+Felipe Martins,Palmeiras,2024,10,22,10,0
+Diego Silva,Palmeiras,2024,21,11,2,0
+Andre Ferreira,Palmeiras,2024,2,7,9,0
+Leo Araujo,Palmeiras,2024,15,11,8,0
+Gustavo Souza,Palmeiras,2024,20,35,7,0
+Thiago Rodrigues,Palmeiras,2024,22,4,9,2
+Henrique Barbosa,Palmeiras,2024,21,31,7,1
+Mateus Oliveira,Palmeiras,2024,7,33,0,1
+Joao Almeida,Santos,2015,10,19,7,0
+Pedro Martins,Santos,2015,20,7,9,1
+Carlos Silva,Santos,2015,20,11,0,0
+Lucas Ferreira,Santos,2015,1,12,6,0
+Rafael Araujo,Santos,2015,3,29,1,1
+Marcos Souza,Santos,2015,7,6,3,0
+Bruno Rodrigues,Santos,2015,0,18,3,0
+Felipe Barbosa,Santos,2015,3,21,0,1
+Diego Oliveira,Santos,2015,17,25,9,0
+Andre Lima,Santos,2015,20,21,7,0
+Leo Nascimento,Santos,2015,18,11,4,0
+Gustavo Costa,Santos,2015,9,30,1,0
+Thiago Gomes,Santos,2015,20,27,0,0
+Henrique Moreira,Santos,2015,7,11,2,1
+Mateus Santos,Santos,2015,21,21,6,0
+Paulo Ribeiro,Santos,2015,14,34,1,1
+Vitor Mendes,Santos,2015,10,19,0,1
+Renato Pereira,Santos,2015,8,15,5,2
+Lucas Almeida,Santos,2016,16,20,7,1
+Rafael Martins,Santos,2016,2,5,8,0
+Marcos Silva,Santos,2016,13,16,1,0
+Bruno Ferreira,Santos,2016,22,29,2,1
+Felipe Araujo,Santos,2016,14,17,3,1
+Diego Souza,Santos,2016,12,21,6,1
+Andre Rodrigues,Santos,2016,3,7,10,0
+Leo Barbosa,Santos,2016,0,6,5,0
+Gustavo Oliveira,Santos,2016,7,17,8,1
+Thiago Lima,Santos,2016,21,26,8,0
+Henrique Nascimento,Santos,2016,18,17,3,0
+Mateus Costa,Santos,2016,11,3,8,0
+Paulo Gomes,Santos,2016,17,23,2,1
+Vitor Moreira,Santos,2016,14,21,10,1
+Renato Santos,Santos,2016,14,24,0,1
+Eduardo Ribeiro,Santos,2016,5,10,1,1
+Caio Mendes,Santos,2016,4,18,6,2
+Gabriel Pereira,Santos,2016,3,13,9,0
+Bruno Almeida,Santos,2017,22,14,5,0
+Felipe Martins,Santos,2017,3,23,9,1
+Diego Silva,Santos,2017,15,31,7,0
+Andre Ferreira,Santos,2017,15,30,3,0
+Leo Araujo,Santos,2017,6,23,6,1
+Gustavo Souza,Santos,2017,19,21,8,0
+Thiago Rodrigues,Santos,2017,8,31,8,1
+Henrique Barbosa,Santos,2017,10,35,7,0
+Mateus Oliveira,Santos,2017,15,12,7,1
+Paulo Lima,Santos,2017,10,6,7,1
+Vitor Nascimento,Santos,2017,1,22,10,0
+Renato Costa,Santos,2017,2,29,9,0
+Eduardo Gomes,Santos,2017,20,19,8,0
+Caio Moreira,Santos,2017,13,10,7,1
+Gabriel Santos,Santos,2017,7,25,1,1
+Arthur Ribeiro,Santos,2017,21,20,2,1
+Bernardo Mendes,Santos,2017,17,33,0,0
+Davi Pereira,Santos,2017,8,30,8,2
+Andre Almeida,Santos,2018,15,18,5,0
+Leo Martins,Santos,2018,18,10,4,2
+Gustavo Silva,Santos,2018,21,4,10,1
+Thiago Ferreira,Santos,2018,14,30,4,1
+Henrique Araujo,Santos,2018,10,4,2,0
+Mateus Souza,Santos,2018,14,25,9,0
+Paulo Rodrigues,Santos,2018,14,19,2,0
+Vitor Barbosa,Santos,2018,11,5,2,1
+Renato Oliveira,Santos,2018,15,25,0,0
+Eduardo Lima,Santos,2018,8,11,5,0
+Caio Nascimento,Santos,2018,1,4,8,0
+Gabriel Costa,Santos,2018,8,7,1,0
+Arthur Gomes,Santos,2018,10,14,4,1
+Bernardo Moreira,Santos,2018,22,5,3,1
+Davi Santos,Santos,2018,2,10,0,1
+Enzo Ribeiro,Santos,2018,15,13,10,1
+Heitor Mendes,Santos,2018,6,14,10,0
+Murilo Pereira,Santos,2018,8,6,1,0
+Thiago Almeida,Santos,2019,0,28,5,0
+Henrique Martins,Santos,2019,12,8,6,1
+Mateus Silva,Santos,2019,19,14,6,0
+Paulo Ferreira,Santos,2019,2,18,8,0
+Vitor Araujo,Santos,2019,20,35,10,0
+Renato Souza,Santos,2019,19,26,7,0
+Eduardo Rodrigues,Santos,2019,16,34,5,0
+Caio Barbosa,Santos,2019,19,11,5,0
+Gabriel Oliveira,Santos,2019,18,19,0,0
+Arthur Lima,Santos,2019,18,21,8,0
+Bernardo Nascimento,Santos,2019,10,32,7,1
+Davi Costa,Santos,2019,20,12,5,0
+Enzo Gomes,Santos,2019,0,3,0,0
+Heitor Moreira,Santos,2019,22,8,2,0
+Murilo Santos,Santos,2019,10,7,3,2
+Nicolas Ribeiro,Santos,2019,13,28,1,0
+Samuel Mendes,Santos,2019,16,19,2,1
+Vinicius Pereira,Santos,2019,17,10,5,3
+Paulo Almeida,Santos,2020,1,16,7,0
+Vitor Martins,Santos,2020,10,34,10,1
+Renato Silva,Santos,2020,1,29,5,1
+Eduardo Ferreira,Santos,2020,8,11,1,1
+Caio Araujo,Santos,2020,16,19,5,0
+Gabriel Souza,Santos,2020,22,10,0,2
+Arthur Rodrigues,Santos,2020,4,35,5,1
+Bernardo Barbosa,Santos,2020,4,31,0,0
+Davi Oliveira,Santos,2020,3,34,9,1
+Enzo Lima,Santos,2020,12,22,1,0
+Heitor Nascimento,Santos,2020,9,5,3,0
+Murilo Costa,Santos,2020,3,25,2,1
+Nicolas Gomes,Santos,2020,2,3,7,0
+Samuel Moreira,Santos,2020,22,4,6,1
+Vinicius Santos,Santos,2020,14,13,9,0
+Joao Ribeiro,Santos,2020,8,14,3,0
+Pedro Mendes,Santos,2020,15,14,1,0
+Carlos Pereira,Santos,2020,10,32,5,0
+Eduardo Almeida,Santos,2021,10,11,8,0
+Caio Martins,Santos,2021,16,30,7,1
+Gabriel Silva,Santos,2021,17,33,8,1
+Arthur Ferreira,Santos,2021,17,23,5,0
+Bernardo Araujo,Santos,2021,22,20,9,2
+Davi Souza,Santos,2021,21,27,6,1
+Enzo Rodrigues,Santos,2021,12,15,7,0
+Heitor Barbosa,Santos,2021,7,14,10,0
+Murilo Oliveira,Santos,2021,1,13,0,0
+Nicolas Lima,Santos,2021,18,11,6,1
+Samuel Nascimento,Santos,2021,22,32,7,0
+Vinicius Costa,Santos,2021,13,3,2,0
+Joao Gomes,Santos,2021,22,6,1,0
+Pedro Moreira,Santos,2021,7,12,5,1
+Carlos Santos,Santos,2021,5,3,3,0
+Lucas Ribeiro,Santos,2021,5,7,10,2
+Rafael Mendes,Santos,2021,22,27,7,1
+Marcos Pereira,Santos,2021,8,29,6,2
+Arthur Almeida,Santos,2022,2,8,10,0
+Bernardo Martins,Santos,2022,7,28,1,0
+Davi Silva,Santos,2022,7,21,10,1
+Enzo Ferreira,Santos,2022,0,27,4,2
+Heitor Araujo,Santos,2022,20,7,6,1
+Murilo Souza,Santos,2022,5,22,3,1
+Nicolas Rodrigues,Santos,2022,18,20,6,1
+Samuel Barbosa,Santos,2022,20,14,5,1
+Vinicius Oliveira,Santos,2022,13,33,7,0
+Joao Lima,Santos,2022,17,29,10,1
+Pedro Nascimento,Santos,2022,1,14,8,0
+Carlos Costa,Santos,2022,18,33,8,0
+Lucas Gomes,Santos,2022,12,18,7,0
+Rafael Moreira,Santos,2022,6,17,7,2
+Marcos Santos,Santos,2022,14,30,5,0
+Bruno Ribeiro,Santos,2022,3,3,5,0
+Felipe Mendes,Santos,2022,7,30,0,0
+Diego Pereira,Santos,2022,15,34,3,0
+Enzo Almeida,Santos,2023,22,17,1,1
+Heitor Martins,Santos,2023,3,29,1,3
+Murilo Silva,Santos,2023,1,23,2,0
+Nicolas Ferreira,Santos,2023,8,12,8,1
+Samuel Araujo,Santos,2023,18,20,9,1
+Vinicius Souza,Santos,2023,20,34,9,0
+Joao Rodrigues,Santos,2023,0,10,10,0
+Pedro Barbosa,Santos,2023,14,26,3,2
+Carlos Oliveira,Santos,2023,20,32,3,0
+Lucas Lima,Santos,2023,10,34,2,0
+Rafael Nascimento,Santos,2023,2,7,3,0
+Marcos Costa,Santos,2023,8,15,0,0
+Bruno Gomes,Santos,2023,14,8,1,0
+Felipe Moreira,Santos,2023,18,4,4,1
+Diego Santos,Santos,2023,19,27,1,1
+Andre Ribeiro,Santos,2023,5,18,8,1
+Leo Mendes,Santos,2023,19,34,0,0
+Gustavo Pereira,Santos,2023,8,16,3,1
+Nicolas Almeida,Santos,2024,22,29,1,0
+Samuel Martins,Santos,2024,9,10,9,0
+Vinicius Silva,Santos,2024,14,28,3,1
+Joao Ferreira,Santos,2024,4,7,7,0
+Pedro Araujo,Santos,2024,20,31,1,1
+Carlos Souza,Santos,2024,17,20,7,0
+Lucas Rodrigues,Santos,2024,22,17,8,0
+Rafael Barbosa,Santos,2024,16,5,4,0
+Marcos Oliveira,Santos,2024,19,13,4,0
+Bruno Lima,Santos,2024,15,12,2,0
+Felipe Nascimento,Santos,2024,22,29,6,0
+Diego Costa,Santos,2024,13,7,1,0
+Andre Gomes,Santos,2024,2,6,10,0
+Leo Moreira,Santos,2024,3,21,3,1
+Gustavo Santos,Santos,2024,11,15,7,0
+Thiago Ribeiro,Santos,2024,14,30,6,0
+Henrique Mendes,Santos,2024,22,25,3,0
+Mateus Pereira,Santos,2024,5,13,2,0
+Joao Lima,Sao Paulo,2015,3,9,8,0
+Pedro Nascimento,Sao Paulo,2015,6,12,0,0
+Carlos Costa,Sao Paulo,2015,20,11,3,0
+Lucas Gomes,Sao Paulo,2015,12,20,1,0
+Rafael Moreira,Sao Paulo,2015,12,10,5,2
+Marcos Santos,Sao Paulo,2015,22,18,10,1
+Bruno Ribeiro,Sao Paulo,2015,15,20,8,0
+Felipe Mendes,Sao Paulo,2015,20,13,3,1
+Diego Pereira,Sao Paulo,2015,1,6,10,0
+Andre Carvalho,Sao Paulo,2015,19,5,8,2
+Leo Cardoso,Sao Paulo,2015,5,7,1,0
+Gustavo Almeida,Sao Paulo,2015,4,13,2,0
+Thiago Martins,Sao Paulo,2015,10,31,10,1
+Henrique Silva,Sao Paulo,2015,11,9,7,0
+Mateus Ferreira,Sao Paulo,2015,21,3,1,1
+Paulo Araujo,Sao Paulo,2015,6,12,6,0
+Vitor Souza,Sao Paulo,2015,11,22,4,0
+Renato Rodrigues,Sao Paulo,2015,10,12,7,0
+Lucas Lima,Sao Paulo,2016,9,12,0,0
+Rafael Nascimento,Sao Paulo,2016,22,23,0,1
+Marcos Costa,Sao Paulo,2016,20,28,10,0
+Bruno Gomes,Sao Paulo,2016,0,28,0,0
+Felipe Moreira,Sao Paulo,2016,10,30,10,0
+Diego Santos,Sao Paulo,2016,4,12,0,0
+Andre Ribeiro,Sao Paulo,2016,9,22,6,0
+Leo Mendes,Sao Paulo,2016,19,16,7,1
+Gustavo Pereira,Sao Paulo,2016,6,17,1,0
+Thiago Carvalho,Sao Paulo,2016,13,11,6,0
+Henrique Cardoso,Sao Paulo,2016,10,23,1,0
+Mateus Almeida,Sao Paulo,2016,10,26,6,1
+Paulo Martins,Sao Paulo,2016,16,28,5,0
+Vitor Silva,Sao Paulo,2016,11,10,9,0
+Renato Ferreira,Sao Paulo,2016,8,35,4,0
+Eduardo Araujo,Sao Paulo,2016,5,3,1,1
+Caio Souza,Sao Paulo,2016,19,27,1,2
+Gabriel Rodrigues,Sao Paulo,2016,9,25,6,0
+Bruno Lima,Sao Paulo,2017,20,27,0,0
+Felipe Nascimento,Sao Paulo,2017,14,25,10,0
+Diego Costa,Sao Paulo,2017,10,30,5,0
+Andre Gomes,Sao Paulo,2017,20,26,0,0
+Leo Moreira,Sao Paulo,2017,17,19,4,0
+Gustavo Santos,Sao Paulo,2017,21,31,6,0
+Thiago Ribeiro,Sao Paulo,2017,4,29,7,0
+Henrique Mendes,Sao Paulo,2017,8,35,2,0
+Mateus Pereira,Sao Paulo,2017,7,31,4,0
+Paulo Carvalho,Sao Paulo,2017,6,10,4,0
+Vitor Cardoso,Sao Paulo,2017,6,4,8,0
+Renato Almeida,Sao Paulo,2017,20,15,3,0
+Eduardo Martins,Sao Paulo,2017,3,21,2,0
+Caio Silva,Sao Paulo,2017,0,11,10,0
+Gabriel Ferreira,Sao Paulo,2017,7,22,0,0
+Arthur Araujo,Sao Paulo,2017,11,27,6,0
+Bernardo Souza,Sao Paulo,2017,20,16,5,1
+Davi Rodrigues,Sao Paulo,2017,5,6,10,1
+Andre Lima,Sao Paulo,2018,5,15,2,0
+Leo Nascimento,Sao Paulo,2018,20,26,1,1
+Gustavo Costa,Sao Paulo,2018,15,18,5,2
+Thiago Gomes,Sao Paulo,2018,10,9,1,0
+Henrique Moreira,Sao Paulo,2018,16,18,2,1
+Mateus Santos,Sao Paulo,2018,4,19,1,1
+Paulo Ribeiro,Sao Paulo,2018,8,9,1,0
+Vitor Mendes,Sao Paulo,2018,21,26,0,0
+Renato Pereira,Sao Paulo,2018,12,7,6,0
+Eduardo Carvalho,Sao Paulo,2018,5,25,6,1
+Caio Cardoso,Sao Paulo,2018,20,3,1,0
+Gabriel Almeida,Sao Paulo,2018,2,28,8,0
+Arthur Martins,Sao Paulo,2018,20,16,3,0
+Bernardo Silva,Sao Paulo,2018,14,23,9,0
+Davi Ferreira,Sao Paulo,2018,8,26,10,0
+Enzo Araujo,Sao Paulo,2018,19,18,1,0
+Heitor Souza,Sao Paulo,2018,17,11,0,2
+Murilo Rodrigues,Sao Paulo,2018,2,11,2,2
+Thiago Lima,Sao Paulo,2019,8,22,6,0
+Henrique Nascimento,Sao Paulo,2019,15,10,6,1
+Mateus Costa,Sao Paulo,2019,21,25,0,0
+Paulo Gomes,Sao Paulo,2019,20,5,4,0
+Vitor Moreira,Sao Paulo,2019,0,29,7,1
+Renato Santos,Sao Paulo,2019,15,35,10,1
+Eduardo Ribeiro,Sao Paulo,2019,21,22,10,1
+Caio Mendes,Sao Paulo,2019,1,4,10,0
+Gabriel Pereira,Sao Paulo,2019,11,29,2,0
+Arthur Carvalho,Sao Paulo,2019,9,20,7,0
+Bernardo Cardoso,Sao Paulo,2019,10,28,1,0
+Davi Almeida,Sao Paulo,2019,22,18,3,0
+Enzo Martins,Sao Paulo,2019,0,15,2,0
+Heitor Silva,Sao Paulo,2019,12,15,0,0
+Murilo Ferreira,Sao Paulo,2019,12,30,1,2
+Nicolas Araujo,Sao Paulo,2019,14,35,5,0
+Samuel Souza,Sao Paulo,2019,20,19,9,0
+Vinicius Rodrigues,Sao Paulo,2019,5,10,2,1
+Paulo Lima,Sao Paulo,2020,4,23,2,1
+Vitor Nascimento,Sao Paulo,2020,3,21,10,0
+Renato Costa,Sao Paulo,2020,3,26,7,1
+Eduardo Gomes,Sao Paulo,2020,3,15,6,1
+Caio Moreira,Sao Paulo,2020,21,14,3,1
+Gabriel Santos,Sao Paulo,2020,22,34,8,0
+Arthur Ribeiro,Sao Paulo,2020,4,12,8,0
+Bernardo Mendes,Sao Paulo,2020,4,8,3,0
+Davi Pereira,Sao Paulo,2020,9,25,4,0
+Enzo Carvalho,Sao Paulo,2020,4,3,7,0
+Heitor Cardoso,Sao Paulo,2020,17,12,10,1
+Murilo Almeida,Sao Paulo,2020,14,3,0,1
+Nicolas Martins,Sao Paulo,2020,4,7,0,0
+Samuel Silva,Sao Paulo,2020,20,6,4,0
+Vinicius Ferreira,Sao Paulo,2020,12,25,9,0
+Joao Araujo,Sao Paulo,2020,2,12,5,1
+Pedro Souza,Sao Paulo,2020,11,32,9,0
+Carlos Rodrigues,Sao Paulo,2020,6,23,0,0
+Eduardo Lima,Sao Paulo,2021,7,32,2,0
+Caio Nascimento,Sao Paulo,2021,2,25,7,0
+Gabriel Costa,Sao Paulo,2021,12,30,4,0
+Arthur Gomes,Sao Paulo,2021,9,35,7,0
+Bernardo Moreira,Sao Paulo,2021,14,27,0,0
+Davi Santos,Sao Paulo,2021,19,35,5,0
+Enzo Ribeiro,Sao Paulo,2021,12,12,1,0
+Heitor Mendes,Sao Paulo,2021,2,28,0,3
+Murilo Pereira,Sao Paulo,2021,16,35,8,0
+Nicolas Carvalho,Sao Paulo,2021,7,6,0,0
+Samuel Cardoso,Sao Paulo,2021,21,30,0,0
+Vinicius Almeida,Sao Paulo,2021,19,14,10,1
+Joao Martins,Sao Paulo,2021,11,7,1,0
+Pedro Silva,Sao Paulo,2021,10,20,5,0
+Carlos Ferreira,Sao Paulo,2021,13,26,8,1
+Lucas Araujo,Sao Paulo,2021,2,10,4,0
+Rafael Souza,Sao Paulo,2021,11,32,4,0
+Marcos Rodrigues,Sao Paulo,2021,15,20,3,1
+Arthur Lima,Sao Paulo,2022,3,32,0,0
+Bernardo Nascimento,Sao Paulo,2022,13,24,6,0
+Davi Costa,Sao Paulo,2022,19,19,5,0
+Enzo Gomes,Sao Paulo,2022,17,11,7,0
+Heitor Moreira,Sao Paulo,2022,11,4,4,0
+Murilo Santos,Sao Paulo,2022,10,21,9,0
+Nicolas Ribeiro,Sao Paulo,2022,21,15,0,1
+Samuel Mendes,Sao Paulo,2022,22,10,8,1
+Vinicius Pereira,Sao Paulo,2022,22,30,3,0
+Joao Carvalho,Sao Paulo,2022,13,20,7,1
+Pedro Cardoso,Sao Paulo,2022,3,17,7,0
+Carlos Almeida,Sao Paulo,2022,1,11,4,0
+Lucas Martins,Sao Paulo,2022,4,14,10,0
+Rafael Silva,Sao Paulo,2022,0,13,5,1
+Marcos Ferreira,Sao Paulo,2022,7,10,0,0
+Bruno Araujo,Sao Paulo,2022,18,13,8,0
+Felipe Souza,Sao Paulo,2022,2,35,2,0
+Diego Rodrigues,Sao Paulo,2022,20,24,7,0
+Enzo Lima,Sao Paulo,2023,2,24,3,1
+Heitor Nascimento,Sao Paulo,2023,7,28,6,1
+Murilo Costa,Sao Paulo,2023,3,4,2,0
+Nicolas Gomes,Sao Paulo,2023,14,34,2,0
+Samuel Moreira,Sao Paulo,2023,15,35,1,0
+Vinicius Santos,Sao Paulo,2023,7,19,4,0
+Joao Ribeiro,Sao Paulo,2023,6,13,7,1
+Pedro Mendes,Sao Paulo,2023,11,12,10,0
+Carlos Pereira,Sao Paulo,2023,12,20,5,0
+Lucas Carvalho,Sao Paulo,2023,3,9,2,1
+Rafael Cardoso,Sao Paulo,2023,12,12,10,0
+Marcos Almeida,Sao Paulo,2023,9,9,0,3
+Bruno Martins,Sao Paulo,2023,11,32,2,0
+Felipe Silva,Sao Paulo,2023,20,35,9,0
+Diego Ferreira,Sao Paulo,2023,19,8,1,0
+Andre Araujo,Sao Paulo,2023,9,25,2,0
+Leo Souza,Sao Paulo,2023,3,5,0,0
+Gustavo Rodrigues,Sao Paulo,2023,13,19,9,1
+Nicolas Lima,Sao Paulo,2024,3,31,8,0
+Samuel Nascimento,Sao Paulo,2024,10,10,0,0
+Vinicius Costa,Sao Paulo,2024,13,11,7,1
+Joao Gomes,Sao Paulo,2024,21,19,6,1
+Pedro Moreira,Sao Paulo,2024,16,18,9,0
+Carlos Santos,Sao Paulo,2024,12,8,5,1
+Lucas Ribeiro,Sao Paulo,2024,22,35,1,1
+Rafael Mendes,Sao Paulo,2024,7,13,8,0
+Marcos Pereira,Sao Paulo,2024,3,29,1,0
+Bruno Carvalho,Sao Paulo,2024,7,21,4,0
+Felipe Cardoso,Sao Paulo,2024,1,30,0,0
+Diego Almeida,Sao Paulo,2024,11,15,8,0
+Andre Martins,Sao Paulo,2024,8,9,6,0
+Leo Silva,Sao Paulo,2024,2,18,9,2
+Gustavo Ferreira,Sao Paulo,2024,13,18,3,0
+Thiago Araujo,Sao Paulo,2024,4,32,4,2
+Henrique Souza,Sao Paulo,2024,1,35,9,0
+Mateus Rodrigues,Sao Paulo,2024,11,30,2,0
+Joao Carvalho,Flamengo,2015,2,34,6,1
+Pedro Cardoso,Flamengo,2015,19,9,6,2
+Carlos Almeida,Flamengo,2015,22,17,4,0
+Lucas Martins,Flamengo,2015,17,31,6,1
+Rafael Silva,Flamengo,2015,21,18,2,1
+Marcos Ferreira,Flamengo,2015,3,17,10,0
+Bruno Araujo,Flamengo,2015,20,10,2,1
+Felipe Souza,Flamengo,2015,10,32,0,0
+Diego Rodrigues,Flamengo,2015,11,9,0,0
+Andre Barbosa,Flamengo,2015,12,32,5,0
+Leo Oliveira,Flamengo,2015,12,12,7,0
+Gustavo Lima,Flamengo,2015,14,22,7,0
+Thiago Nascimento,Flamengo,2015,14,30,10,1
+Henrique Costa,Flamengo,2015,7,25,7,2
+Mateus Gomes,Flamengo,2015,16,10,6,0
+Paulo Moreira,Flamengo,2015,5,14,5,0
+Vitor Santos,Flamengo,2015,17,8,0,0
+Renato Ribeiro,Flamengo,2015,9,4,9,0
+Lucas Carvalho,Flamengo,2016,15,12,8,0
+Rafael Cardoso,Flamengo,2016,18,22,9,2
+Marcos Almeida,Flamengo,2016,9,9,0,0
+Bruno Martins,Flamengo,2016,9,32,7,0
+Felipe Silva,Flamengo,2016,8,11,2,2
+Diego Ferreira,Flamengo,2016,19,20,3,0
+Andre Araujo,Flamengo,2016,1,35,9,0
+Leo Souza,Flamengo,2016,20,32,7,0
+Gustavo Rodrigues,Flamengo,2016,5,5,8,0
+Thiago Barbosa,Flamengo,2016,3,11,8,0
+Henrique Oliveira,Flamengo,2016,1,30,6,0
+Mateus Lima,Flamengo,2016,6,9,2,0
+Paulo Nascimento,Flamengo,2016,21,6,6,0
+Vitor Costa,Flamengo,2016,15,4,3,0
+Renato Gomes,Flamengo,2016,0,34,6,1
+Eduardo Moreira,Flamengo,2016,4,21,9,0
+Caio Santos,Flamengo,2016,12,27,5,0
+Gabriel Ribeiro,Flamengo,2016,0,5,2,2
+Bruno Carvalho,Flamengo,2017,8,30,8,0
+Felipe Cardoso,Flamengo,2017,1,29,9,1
+Diego Almeida,Flamengo,2017,14,11,1,0
+Andre Martins,Flamengo,2017,21,21,8,0
+Leo Silva,Flamengo,2017,21,23,6,0
+Gustavo Ferreira,Flamengo,2017,3,20,1,0
+Thiago Araujo,Flamengo,2017,1,30,1,0
+Henrique Souza,Flamengo,2017,20,7,5,1
+Mateus Rodrigues,Flamengo,2017,9,22,10,0
+Paulo Barbosa,Flamengo,2017,10,17,1,0
+Vitor Oliveira,Flamengo,2017,5,27,8,0
+Renato Lima,Flamengo,2017,21,22,10,0
+Eduardo Nascimento,Flamengo,2017,20,24,5,0
+Caio Costa,Flamengo,2017,8,4,2,2
+Gabriel Gomes,Flamengo,2017,15,11,5,1
+Arthur Moreira,Flamengo,2017,1,24,10,0
+Bernardo Santos,Flamengo,2017,15,6,9,1
+Davi Ribeiro,Flamengo,2017,2,32,10,0
+Andre Carvalho,Flamengo,2018,0,10,8,0
+Leo Cardoso,Flamengo,2018,5,21,10,1
+Gustavo Almeida,Flamengo,2018,16,34,2,0
+Thiago Martins,Flamengo,2018,17,16,4,1
+Henrique Silva,Flamengo,2018,12,5,1,0
+Mateus Ferreira,Flamengo,2018,0,20,0,1
+Paulo Araujo,Flamengo,2018,0,26,6,0
+Vitor Souza,Flamengo,2018,1,3,6,0
+Renato Rodrigues,Flamengo,2018,14,12,10,0
+Eduardo Barbosa,Flamengo,2018,13,11,3,1
+Caio Oliveira,Flamengo,2018,17,24,10,2
+Gabriel Lima,Flamengo,2018,12,10,1,2
+Arthur Nascimento,Flamengo,2018,9,6,0,0
+Bernardo Costa,Flamengo,2018,17,12,9,1
+Davi Gomes,Flamengo,2018,9,15,5,0
+Enzo Moreira,Flamengo,2018,15,34,6,0
+Heitor Santos,Flamengo,2018,14,28,9,1
+Murilo Ribeiro,Flamengo,2018,8,26,5,1
+Thiago Carvalho,Flamengo,2019,8,7,0,1
+Henrique Cardoso,Flamengo,2019,18,23,5,1
+Mateus Almeida,Flamengo,2019,21,21,1,0
+Paulo Martins,Flamengo,2019,6,17,7,2
+Vitor Silva,Flamengo,2019,7,16,1,0
+Renato Ferreira,Flamengo,2019,15,18,7,1
+Eduardo Araujo,Flamengo,2019,7,20,5,0
+Caio Souza,Flamengo,2019,17,23,5,0
+Gabriel Rodrigues,Flamengo,2019,0,32,9,0
+Arthur Barbosa,Flamengo,2019,3,31,6,0
+Bernardo Oliveira,Flamengo,2019,0,19,7,0
+Davi Lima,Flamengo,2019,8,34,0,0
+Enzo Nascimento,Flamengo,2019,20,33,6,0
+Heitor Costa,Flamengo,2019,2,20,4,0
+Murilo Gomes,Flamengo,2019,5,30,2,1
+Nicolas Moreira,Flamengo,2019,11,6,8,0
+Samuel Santos,Flamengo,2019,14,18,8,1
+Vinicius Ribeiro,Flamengo,2019,2,10,2,0
+Paulo Carvalho,Flamengo,2020,12,35,7,0
+Vitor Cardoso,Flamengo,2020,21,27,10,0
+Renato Almeida,Flamengo,2020,6,10,4,1
+Eduardo Martins,Flamengo,2020,21,16,2,0
+Caio Silva,Flamengo,2020,8,22,7,1
+Gabriel Ferreira,Flamengo,2020,0,26,0,1
+Arthur Araujo,Flamengo,2020,7,33,10,0
+Bernardo Souza,Flamengo,2020,11,3,7,1
+Davi Rodrigues,Flamengo,2020,15,7,0,0
+Enzo Barbosa,Flamengo,2020,3,4,5,1
+Heitor Oliveira,Flamengo,2020,5,26,6,2
+Murilo Lima,Flamengo,2020,5,15,4,0
+Nicolas Nascimento,Flamengo,2020,3,5,1,1
+Samuel Costa,Flamengo,2020,4,6,8,1
+Vinicius Gomes,Flamengo,2020,21,19,3,0
+Joao Moreira,Flamengo,2020,8,14,6,0
+Pedro Santos,Flamengo,2020,22,30,0,0
+Carlos Ribeiro,Flamengo,2020,12,16,8,0
+Eduardo Carvalho,Flamengo,2021,9,7,6,0
+Caio Cardoso,Flamengo,2021,1,5,0,0
+Gabriel Almeida,Flamengo,2021,8,34,0,0
+Arthur Martins,Flamengo,2021,2,17,1,0
+Bernardo Silva,Flamengo,2021,3,25,7,1
+Davi Ferreira,Flamengo,2021,11,13,6,1
+Enzo Araujo,Flamengo,2021,19,4,10,0
+Heitor Souza,Flamengo,2021,15,33,3,1
+Murilo Rodrigues,Flamengo,2021,9,13,4,1
+Nicolas Barbosa,Flamengo,2021,19,9,10,0
+Samuel Oliveira,Flamengo,2021,14,12,7,0
+Vinicius Lima,Flamengo,2021,20,17,7,2
+Joao Nascimento,Flamengo,2021,16,24,7,2
+Pedro Costa,Flamengo,2021,22,10,6,0
+Carlos Gomes,Flamengo,2021,13,19,10,1
+Lucas Moreira,Flamengo,2021,2,8,4,0
+Rafael Santos,Flamengo,2021,21,4,4,0
+Marcos Ribeiro,Flamengo,2021,2,25,5,0
+Arthur Carvalho,Flamengo,2022,15,28,5,0
+Bernardo Cardoso,Flamengo,2022,7,17,1,1
+Davi Almeida,Flamengo,2022,10,14,10,0
+Enzo Martins,Flamengo,2022,13,4,7,1
+Heitor Silva,Flamengo,2022,12,8,6,1
+Murilo Ferreira,Flamengo,2022,13,7,0,0
+Nicolas Araujo,Flamengo,2022,14,3,9,1
+Samuel Souza,Flamengo,2022,6,31,5,1
+Vinicius Rodrigues,Flamengo,2022,9,17,9,1
+Joao Barbosa,Flamengo,2022,22,32,3,0
+Pedro Oliveira,Flamengo,2022,9,31,5,1
+Carlos Lima,Flamengo,2022,19,11,5,1
+Lucas Nascimento,Flamengo,2022,13,10,10,0
+Rafael Costa,Flamengo,2022,11,21,2,0
+Marcos Gomes,Flamengo,2022,14,6,6,0
+Bruno Moreira,Flamengo,2022,1,31,6,0
+Felipe Santos,Flamengo,2022,8,20,0,0
+Diego Ribeiro,Flamengo,2022,13,17,9,0
+Enzo Carvalho,Flamengo,2023,7,8,7,0
+Heitor Cardoso,Flamengo,2023,20,9,1,0
+Murilo Almeida,Flamengo,2023,2,24,5,0
+Nicolas Martins,Flamengo,2023,12,6,8,0
+Samuel Silva,Flamengo,2023,16,22,8,0
+Vinicius Ferreira,Flamengo,2023,10,24,1,0
+Joao Araujo,Flamengo,2023,19,9,0,0
+Pedro Souza,Flamengo,2023,19,21,10,1
+Carlos Rodrigues,Flamengo,2023,8,23,7,0
+Lucas Barbosa,Flamengo,2023,9,27,1,0
+Rafael Oliveira,Flamengo,2023,8,28,4,0
+Marcos Lima,Flamengo,2023,12,20,2,0
+Bruno Nascimento,Flamengo,2023,21,19,2,1
+Felipe Costa,Flamengo,2023,6,9,0,0
+Diego Gomes,Flamengo,2023,8,17,1,1
+Andre Moreira,Flamengo,2023,16,8,0,1
+Leo Santos,Flamengo,2023,3,23,1,0
+Gustavo Ribeiro,Flamengo,2023,5,31,0,0
+Nicolas Carvalho,Flamengo,2024,3,32,3,3
+Samuel Cardoso,Flamengo,2024,14,3,2,2
+Vinicius Almeida,Flamengo,2024,14,27,10,0
+Joao Martins,Flamengo,2024,21,18,1,0
+Pedro Silva,Flamengo,2024,17,20,6,0
+Carlos Ferreira,Flamengo,2024,9,22,6,0
+Lucas Araujo,Flamengo,2024,5,9,0,0
+Rafael Souza,Flamengo,2024,16,27,6,0
+Marcos Rodrigues,Flamengo,2024,14,22,10,0
+Bruno Barbosa,Flamengo,2024,8,8,4,2
+Felipe Oliveira,Flamengo,2024,5,18,1,0
+Diego Lima,Flamengo,2024,14,26,7,0
+Andre Nascimento,Flamengo,2024,19,14,2,3
+Leo Costa,Flamengo,2024,22,3,6,0
+Gustavo Gomes,Flamengo,2024,15,35,2,0
+Thiago Moreira,Flamengo,2024,7,24,5,0
+Henrique Santos,Flamengo,2024,1,23,1,0
+Mateus Ribeiro,Flamengo,2024,12,18,4,0
+Joao Barbosa,Fluminense,2015,1,31,8,2
+Pedro Oliveira,Fluminense,2015,3,4,1,1
+Carlos Lima,Fluminense,2015,17,22,0,0
+Lucas Nascimento,Fluminense,2015,13,18,1,1
+Rafael Costa,Fluminense,2015,14,26,4,0
+Marcos Gomes,Fluminense,2015,14,25,0,0
+Bruno Moreira,Fluminense,2015,5,10,7,1
+Felipe Santos,Fluminense,2015,17,25,6,0
+Diego Ribeiro,Fluminense,2015,7,30,7,0
+Andre Mendes,Fluminense,2015,11,6,10,0
+Leo Pereira,Fluminense,2015,1,17,6,1
+Gustavo Carvalho,Fluminense,2015,20,27,3,1
+Thiago Cardoso,Fluminense,2015,8,11,3,1
+Henrique Almeida,Fluminense,2015,7,3,10,1
+Mateus Martins,Fluminense,2015,18,3,5,0
+Paulo Silva,Fluminense,2015,2,27,7,0
+Vitor Ferreira,Fluminense,2015,21,29,4,2
+Renato Araujo,Fluminense,2015,8,19,9,0
+Lucas Barbosa,Fluminense,2016,10,34,10,1
+Rafael Oliveira,Fluminense,2016,7,18,1,0
+Marcos Lima,Fluminense,2016,7,9,5,0
+Bruno Nascimento,Fluminense,2016,9,17,7,0
+Felipe Costa,Fluminense,2016,7,20,6,1
+Diego Gomes,Fluminense,2016,11,22,8,1
+Andre Moreira,Fluminense,2016,14,30,2,3
+Leo Santos,Fluminense,2016,1,7,10,2
+Gustavo Ribeiro,Fluminense,2016,8,32,10,0
+Thiago Mendes,Fluminense,2016,1,16,6,0
+Henrique Pereira,Fluminense,2016,1,3,9,1
+Mateus Carvalho,Fluminense,2016,12,4,8,1
+Paulo Cardoso,Fluminense,2016,0,12,1,1
+Vitor Almeida,Fluminense,2016,19,31,5,0
+Renato Martins,Fluminense,2016,18,30,3,1
+Eduardo Silva,Fluminense,2016,18,33,3,0
+Caio Ferreira,Fluminense,2016,5,5,3,0
+Gabriel Araujo,Fluminense,2016,6,14,5,0
+Bruno Barbosa,Fluminense,2017,18,24,2,0
+Felipe Oliveira,Fluminense,2017,20,34,4,0
+Diego Lima,Fluminense,2017,10,23,7,1
+Andre Nascimento,Fluminense,2017,13,26,1,3
+Leo Costa,Fluminense,2017,19,16,0,0
+Gustavo Gomes,Fluminense,2017,6,19,6,2
+Thiago Moreira,Fluminense,2017,10,10,1,3
+Henrique Santos,Fluminense,2017,7,6,5,3
+Mateus Ribeiro,Fluminense,2017,11,31,4,0
+Paulo Mendes,Fluminense,2017,6,35,0,0
+Vitor Pereira,Fluminense,2017,13,12,1,1
+Renato Carvalho,Fluminense,2017,6,11,3,0
+Eduardo Cardoso,Fluminense,2017,17,24,3,0
+Caio Almeida,Fluminense,2017,6,33,3,0
+Gabriel Martins,Fluminense,2017,11,32,4,0
+Arthur Silva,Fluminense,2017,0,4,7,1
+Bernardo Ferreira,Fluminense,2017,13,21,10,0
+Davi Araujo,Fluminense,2017,6,3,9,0
+Andre Barbosa,Fluminense,2018,5,13,3,0
+Leo Oliveira,Fluminense,2018,18,19,10,1
+Gustavo Lima,Fluminense,2018,7,35,6,1
+Thiago Nascimento,Fluminense,2018,16,8,4,0
+Henrique Costa,Fluminense,2018,11,23,3,1
+Mateus Gomes,Fluminense,2018,18,6,10,0
+Paulo Moreira,Fluminense,2018,12,27,5,0
+Vitor Santos,Fluminense,2018,15,32,7,0
+Renato Ribeiro,Fluminense,2018,5,21,1,0
+Eduardo Mendes,Fluminense,2018,17,7,1,0
+Caio Pereira,Fluminense,2018,15,21,1,0
+Gabriel Carvalho,Fluminense,2018,22,12,8,0
+Arthur Cardoso,Fluminense,2018,5,7,4,1
+Bernardo Almeida,Fluminense,2018,10,23,0,1
+Davi Martins,Fluminense,2018,0,13,5,3
+Enzo Silva,Fluminense,2018,6,20,5,0
+Heitor Ferreira,Fluminense,2018,0,15,6,2
+Murilo Araujo,Fluminense,2018,20,25,6,1
+Thiago Barbosa,Fluminense,2019,11,23,0,0
+Henrique Oliveira,Fluminense,2019,8,29,7,0
+Mateus Lima,Fluminense,2019,5,13,4,0
+Paulo Nascimento,Fluminense,2019,14,8,9,3
+Vitor Costa,Fluminense,2019,19,22,0,0
+Renato Gomes,Fluminense,2019,10,20,5,0
+Eduardo Moreira,Fluminense,2019,1,7,5,2
+Caio Santos,Fluminense,2019,16,19,7,0
+Gabriel Ribeiro,Fluminense,2019,6,24,4,0
+Arthur Mendes,Fluminense,2019,8,19,1,0
+Bernardo Pereira,Fluminense,2019,22,19,0,0
+Davi Carvalho,Fluminense,2019,10,34,9,1
+Enzo Cardoso,Fluminense,2019,15,26,5,0
+Heitor Almeida,Fluminense,2019,18,25,3,0
+Murilo Martins,Fluminense,2019,2,22,1,0
+Nicolas Silva,Fluminense,2019,15,6,0,0
+Samuel Ferreira,Fluminense,2019,4,14,4,2
+Vinicius Araujo,Fluminense,2019,3,32,2,0
+Paulo Barbosa,Fluminense,2020,16,33,4,0
+Vitor Oliveira,Fluminense,2020,20,16,2,0
+Renato Lima,Fluminense,2020,10,35,10,0
+Eduardo Nascimento,Fluminense,2020,2,20,8,0
+Caio Costa,Fluminense,2020,7,12,7,0
+Gabriel Gomes,Fluminense,2020,4,19,10,0
+Arthur Moreira,Fluminense,2020,20,31,5,0
+Bernardo Santos,Fluminense,2020,6,16,9,1
+Davi Ribeiro,Fluminense,2020,12,10,1,0
+Enzo Mendes,Fluminense,2020,2,10,3,0
+Heitor Pereira,Fluminense,2020,22,31,7,0
+Murilo Carvalho,Fluminense,2020,5,3,8,1
+Nicolas Cardoso,Fluminense,2020,18,9,0,0
+Samuel Almeida,Fluminense,2020,2,4,5,1
+Vinicius Martins,Fluminense,2020,15,7,1,1
+Joao Silva,Fluminense,2020,22,5,1,1
+Pedro Ferreira,Fluminense,2020,12,12,6,0
+Carlos Araujo,Fluminense,2020,11,30,3,1
+Eduardo Barbosa,Fluminense,2021,10,16,4,1
+Caio Oliveira,Fluminense,2021,1,8,4,1
+Gabriel Lima,Fluminense,2021,15,6,3,0
+Arthur Nascimento,Fluminense,2021,5,14,5,0
+Bernardo Costa,Fluminense,2021,15,23,10,1
+Davi Gomes,Fluminense,2021,22,11,1,0
+Enzo Moreira,Fluminense,2021,12,28,4,0
+Heitor Santos,Fluminense,2021,0,7,6,0
+Murilo Ribeiro,Fluminense,2021,8,34,6,0
+Nicolas Mendes,Fluminense,2021,21,11,0,1
+Samuel Pereira,Fluminense,2021,21,17,6,0
+Vinicius Carvalho,Fluminense,2021,22,28,3,1
+Joao Cardoso,Fluminense,2021,19,30,0,2
+Pedro Almeida,Fluminense,2021,19,12,9,0
+Carlos Martins,Fluminense,2021,0,10,7,0
+Lucas Silva,Fluminense,2021,8,17,2,0
+Rafael Ferreira,Fluminense,2021,18,31,9,0
+Marcos Araujo,Fluminense,2021,16,12,6,1
+Arthur Barbosa,Fluminense,2022,19,12,9,1
+Bernardo Oliveira,Fluminense,2022,19,23,9,1
+Davi Lima,Fluminense,2022,2,21,5,0
+Enzo Nascimento,Fluminense,2022,13,17,6,0
+Heitor Costa,Fluminense,2022,2,3,7,1
+Murilo Gomes,Fluminense,2022,6,22,7,0
+Nicolas Moreira,Fluminense,2022,0,6,6,0
+Samuel Santos,Fluminense,2022,17,25,1,0
+Vinicius Ribeiro,Fluminense,2022,17,11,7,0
+Joao Mendes,Fluminense,2022,19,11,2,1
+Pedro Pereira,Fluminense,2022,17,33,1,0
+Carlos Carvalho,Fluminense,2022,12,25,6,0
+Lucas Cardoso,Fluminense,2022,6,32,6,0
+Rafael Almeida,Fluminense,2022,2,12,6,0
+Marcos Martins,Fluminense,2022,1,27,7,2
+Bruno Silva,Fluminense,2022,8,21,4,2
+Felipe Ferreira,Fluminense,2022,2,7,3,2
+Diego Araujo,Fluminense,2022,1,3,8,0
+Enzo Barbosa,Fluminense,2023,4,6,5,0
+Heitor Oliveira,Fluminense,2023,20,4,0,0
+Murilo Lima,Fluminense,2023,18,17,7,1
+Nicolas Nascimento,Fluminense,2023,2,14,5,0
+Samuel Costa,Fluminense,2023,17,17,9,1
+Vinicius Gomes,Fluminense,2023,4,3,7,0
+Joao Moreira,Fluminense,2023,18,21,1,1
+Pedro Santos,Fluminense,2023,1,3,9,0
+Carlos Ribeiro,Fluminense,2023,16,29,7,0
+Lucas Mendes,Fluminense,2023,20,35,10,0
+Rafael Pereira,Fluminense,2023,4,7,5,0
+Marcos Carvalho,Fluminense,2023,14,23,7,0
+Bruno Cardoso,Fluminense,2023,9,30,2,0
+Felipe Almeida,Fluminense,2023,17,5,3,0
+Diego Martins,Fluminense,2023,6,31,1,2
+Andre Silva,Fluminense,2023,6,30,8,0
+Leo Ferreira,Fluminense,2023,1,9,3,0
+Gustavo Araujo,Fluminense,2023,5,27,10,1
+Nicolas Barbosa,Fluminense,2024,1,13,6,0
+Samuel Oliveira,Fluminense,2024,5,23,4,0
+Vinicius Lima,Fluminense,2024,21,29,1,0
+Joao Nascimento,Fluminense,2024,15,3,0,1
+Pedro Costa,Fluminense,2024,2,20,10,0
+Carlos Gomes,Fluminense,2024,5,31,5,2
+Lucas Moreira,Fluminense,2024,21,18,8,0
+Rafael Santos,Fluminense,2024,18,29,7,1
+Marcos Ribeiro,Fluminense,2024,1,25,2,1
+Bruno Mendes,Fluminense,2024,1,30,10,0
+Felipe Pereira,Fluminense,2024,18,24,1,0
+Diego Carvalho,Fluminense,2024,6,22,10,1
+Andre Cardoso,Fluminense,2024,7,23,2,0
+Leo Almeida,Fluminense,2024,22,6,2,1
+Gustavo Martins,Fluminense,2024,8,22,2,0
+Thiago Silva,Fluminense,2024,1,4,2,0
+Henrique Ferreira,Fluminense,2024,16,28,2,0
+Mateus Araujo,Fluminense,2024,19,4,8,0
+Joao Mendes,Vasco,2015,7,27,3,0
+Pedro Pereira,Vasco,2015,14,20,3,0
+Carlos Carvalho,Vasco,2015,10,23,0,0
+Lucas Cardoso,Vasco,2015,3,15,1,3
+Rafael Almeida,Vasco,2015,13,7,8,0
+Marcos Martins,Vasco,2015,21,7,10,1
+Bruno Silva,Vasco,2015,18,24,0,1
+Felipe Ferreira,Vasco,2015,0,9,0,0
+Diego Araujo,Vasco,2015,7,4,3,0
+Andre Souza,Vasco,2015,2,35,1,0
+Leo Rodrigues,Vasco,2015,8,26,0,0
+Gustavo Barbosa,Vasco,2015,8,22,2,0
+Thiago Oliveira,Vasco,2015,15,10,5,0
+Henrique Lima,Vasco,2015,4,7,4,1
+Mateus Nascimento,Vasco,2015,19,23,9,0
+Paulo Costa,Vasco,2015,3,7,3,0
+Vitor Gomes,Vasco,2015,3,31,4,0
+Renato Moreira,Vasco,2015,6,19,6,1
+Lucas Mendes,Vasco,2016,6,23,2,0
+Rafael Pereira,Vasco,2016,7,11,4,0
+Marcos Carvalho,Vasco,2016,19,14,4,0
+Bruno Cardoso,Vasco,2016,4,24,7,0
+Felipe Almeida,Vasco,2016,7,14,3,0
+Diego Martins,Vasco,2016,6,12,7,0
+Andre Silva,Vasco,2016,4,16,9,1
+Leo Ferreira,Vasco,2016,10,16,9,0
+Gustavo Araujo,Vasco,2016,14,16,7,2
+Thiago Souza,Vasco,2016,1,14,2,1
+Henrique Rodrigues,Vasco,2016,18,16,0,0
+Mateus Barbosa,Vasco,2016,21,29,6,0
+Paulo Oliveira,Vasco,2016,13,31,1,0
+Vitor Lima,Vasco,2016,6,35,0,0
+Renato Nascimento,Vasco,2016,13,30,0,2
+Eduardo Costa,Vasco,2016,13,31,1,0
+Caio Gomes,Vasco,2016,2,31,9,2
+Gabriel Moreira,Vasco,2016,21,4,9,1
+Bruno Mendes,Vasco,2017,20,15,2,0
+Felipe Pereira,Vasco,2017,12,6,0,1
+Diego Carvalho,Vasco,2017,9,24,0,0
+Andre Cardoso,Vasco,2017,22,13,5,1
+Leo Almeida,Vasco,2017,8,32,1,0
+Gustavo Martins,Vasco,2017,14,13,1,1
+Thiago Silva,Vasco,2017,1,10,4,0
+Henrique Ferreira,Vasco,2017,16,28,5,1
+Mateus Araujo,Vasco,2017,14,29,2,0
+Paulo Souza,Vasco,2017,16,29,10,0
+Vitor Rodrigues,Vasco,2017,17,30,10,0
+Renato Barbosa,Vasco,2017,4,18,4,0
+Eduardo Oliveira,Vasco,2017,13,13,7,0
+Caio Lima,Vasco,2017,19,20,3,1
+Gabriel Nascimento,Vasco,2017,13,12,7,0
+Arthur Costa,Vasco,2017,15,26,1,1
+Bernardo Gomes,Vasco,2017,21,12,6,0
+Davi Moreira,Vasco,2017,16,13,1,0
+Andre Mendes,Vasco,2018,11,15,2,0
+Leo Pereira,Vasco,2018,12,24,8,1
+Gustavo Carvalho,Vasco,2018,7,19,0,0
+Thiago Cardoso,Vasco,2018,21,12,4,0
+Henrique Almeida,Vasco,2018,16,27,0,0
+Mateus Martins,Vasco,2018,18,33,6,0
+Paulo Silva,Vasco,2018,9,18,3,0
+Vitor Ferreira,Vasco,2018,10,9,0,0
+Renato Araujo,Vasco,2018,1,29,7,0
+Eduardo Souza,Vasco,2018,9,19,3,0
+Caio Rodrigues,Vasco,2018,8,5,0,1
+Gabriel Barbosa,Vasco,2018,15,18,1,0
+Arthur Oliveira,Vasco,2018,20,6,3,0
+Bernardo Lima,Vasco,2018,5,23,4,0
+Davi Nascimento,Vasco,2018,10,4,8,3
+Enzo Costa,Vasco,2018,2,32,2,0
+Heitor Gomes,Vasco,2018,14,34,9,0
+Murilo Moreira,Vasco,2018,13,21,9,0
+Thiago Mendes,Vasco,2019,13,27,6,1
+Henrique Pereira,Vasco,2019,8,29,0,0
+Mateus Carvalho,Vasco,2019,5,12,6,1
+Paulo Cardoso,Vasco,2019,10,12,1,0
+Vitor Almeida,Vasco,2019,11,26,0,1
+Renato Martins,Vasco,2019,15,17,6,0
+Eduardo Silva,Vasco,2019,18,35,10,0
+Caio Ferreira,Vasco,2019,13,9,5,0
+Gabriel Araujo,Vasco,2019,6,11,1,0
+Arthur Souza,Vasco,2019,6,16,7,1
+Bernardo Rodrigues,Vasco,2019,21,11,4,0
+Davi Barbosa,Vasco,2019,15,26,1,0
+Enzo Oliveira,Vasco,2019,22,26,0,1
+Heitor Lima,Vasco,2019,13,24,6,0
+Murilo Nascimento,Vasco,2019,16,19,7,1
+Nicolas Costa,Vasco,2019,8,17,8,0
+Samuel Gomes,Vasco,2019,22,23,0,0
+Vinicius Moreira,Vasco,2019,15,9,9,1
+Paulo Mendes,Vasco,2020,8,20,5,1
+Vitor Pereira,Vasco,2020,5,11,4,0
+Renato Carvalho,Vasco,2020,19,21,8,0
+Eduardo Cardoso,Vasco,2020,12,7,7,1
+Caio Almeida,Vasco,2020,12,35,6,0
+Gabriel Martins,Vasco,2020,16,15,4,0
+Arthur Silva,Vasco,2020,2,10,1,0
+Bernardo Ferreira,Vasco,2020,14,12,4,1
+Davi Araujo,Vasco,2020,4,29,8,1
+Enzo Souza,Vasco,2020,15,11,3,2
+Heitor Rodrigues,Vasco,2020,19,14,8,1
+Murilo Barbosa,Vasco,2020,12,12,8,0
+Nicolas Oliveira,Vasco,2020,5,3,10,1
+Samuel Lima,Vasco,2020,3,22,1,1
+Vinicius Nascimento,Vasco,2020,5,31,9,1
+Joao Costa,Vasco,2020,20,24,10,1
+Pedro Gomes,Vasco,2020,9,31,2,0
+Carlos Moreira,Vasco,2020,11,18,5,0
+Eduardo Mendes,Vasco,2021,0,30,2,1
+Caio Pereira,Vasco,2021,5,25,4,0
+Gabriel Carvalho,Vasco,2021,15,21,8,0
+Arthur Cardoso,Vasco,2021,12,9,2,1
+Bernardo Almeida,Vasco,2021,7,27,7,0
+Davi Martins,Vasco,2021,17,10,3,0
+Enzo Silva,Vasco,2021,13,5,8,0
+Heitor Ferreira,Vasco,2021,8,29,9,1
+Murilo Araujo,Vasco,2021,0,4,2,1
+Nicolas Souza,Vasco,2021,4,27,3,0
+Samuel Rodrigues,Vasco,2021,6,25,7,1
+Vinicius Barbosa,Vasco,2021,7,6,0,0
+Joao Oliveira,Vasco,2021,13,31,10,1
+Pedro Lima,Vasco,2021,1,33,10,1
+Carlos Nascimento,Vasco,2021,5,31,5,1
+Lucas Costa,Vasco,2021,21,34,2,1
+Rafael Gomes,Vasco,2021,6,24,9,2
+Marcos Moreira,Vasco,2021,20,10,6,2
+Arthur Mendes,Vasco,2022,5,23,10,0
+Bernardo Pereira,Vasco,2022,7,20,9,0
+Davi Carvalho,Vasco,2022,9,34,10,1
+Enzo Cardoso,Vasco,2022,9,33,5,1
+Heitor Almeida,Vasco,2022,7,24,6,1
+Murilo Martins,Vasco,2022,11,33,7,1
+Nicolas Silva,Vasco,2022,7,6,6,2
+Samuel Ferreira,Vasco,2022,2,34,7,0
+Vinicius Araujo,Vasco,2022,5,13,1,0
+Joao Souza,Vasco,2022,12,3,5,0
+Pedro Rodrigues,Vasco,2022,6,7,2,1
+Carlos Barbosa,Vasco,2022,18,13,6,0
+Lucas Oliveira,Vasco,2022,15,12,10,0
+Rafael Lima,Vasco,2022,3,17,6,1
+Marcos Nascimento,Vasco,2022,7,13,10,0
+Bruno Costa,Vasco,2022,10,34,0,0
+Felipe Gomes,Vasco,2022,5,21,7,0
+Diego Moreira,Vasco,2022,17,15,9,1
+Enzo Mendes,Vasco,2023,16,6,4,0
+Heitor Pereira,Vasco,2023,2,30,1,0
+Murilo Carvalho,Vasco,2023,13,29,6,0
+Nicolas Cardoso,Vasco,2023,8,22,0,0
+Samuel Almeida,Vasco,2023,2,7,8,0
+Vinicius Martins,Vasco,2023,6,28,10,0
+Joao Silva,Vasco,2023,3,25,0,0
+Pedro Ferreira,Vasco,2023,1,27,2,0
+Carlos Araujo,Vasco,2023,10,35,10,0
+Lucas Souza,Vasco,2023,5,5,8,0
+Rafael Rodrigues,Vasco,2023,12,34,7,0
+Marcos Barbosa,Vasco,2023,16,34,8,0
+Bruno Oliveira,Vasco,2023,5,28,2,0
+Felipe Lima,Vasco,2023,6,34,3,0
+Diego Nascimento,Vasco,2023,8,15,2,0
+Andre Costa,Vasco,2023,16,22,2,1
+Leo Gomes,Vasco,2023,14,5,7,0
+Gustavo Moreira,Vasco,2023,6,9,10,0
+Nicolas Mendes,Vasco,2024,3,27,9,2
+Samuel Pereira,Vasco,2024,8,14,2,0
+Vinicius Carvalho,Vasco,2024,4,9,2,0
+Joao Cardoso,Vasco,2024,4,19,10,1
+Pedro Almeida,Vasco,2024,3,24,2,0
+Carlos Martins,Vasco,2024,11,26,7,0
+Lucas Silva,Vasco,2024,21,32,3,1
+Rafael Ferreira,Vasco,2024,18,31,9,0
+Marcos Araujo,Vasco,2024,12,25,3,0
+Bruno Souza,Vasco,2024,2,15,8,0
+Felipe Rodrigues,Vasco,2024,9,31,1,0
+Diego Barbosa,Vasco,2024,18,24,10,2
+Andre Oliveira,Vasco,2024,11,34,5,0
+Leo Lima,Vasco,2024,15,21,1,0
+Gustavo Nascimento,Vasco,2024,21,30,3,0
+Thiago Costa,Vasco,2024,14,14,9,0
+Henrique Gomes,Vasco,2024,2,27,7,2
+Mateus Moreira,Vasco,2024,11,11,4,0
+Joao Souza,Botafogo,2015,15,21,7,0
+Pedro Rodrigues,Botafogo,2015,15,3,8,1
+Carlos Barbosa,Botafogo,2015,13,4,7,1
+Lucas Oliveira,Botafogo,2015,5,22,2,1
+Rafael Lima,Botafogo,2015,16,20,9,0
+Marcos Nascimento,Botafogo,2015,21,25,4,0
+Bruno Costa,Botafogo,2015,5,16,1,0
+Felipe Gomes,Botafogo,2015,6,30,2,1
+Diego Moreira,Botafogo,2015,2,5,8,1
+Andre Santos,Botafogo,2015,11,35,1,0
+Leo Ribeiro,Botafogo,2015,20,15,2,0
+Gustavo Mendes,Botafogo,2015,12,17,10,1
+Thiago Pereira,Botafogo,2015,11,29,7,0
+Henrique Carvalho,Botafogo,2015,6,34,7,1
+Mateus Cardoso,Botafogo,2015,17,30,2,0
+Paulo Almeida,Botafogo,2015,22,21,8,0
+Vitor Martins,Botafogo,2015,14,35,6,0
+Renato Silva,Botafogo,2015,14,35,9,1
+Lucas Souza,Botafogo,2016,19,19,5,2
+Rafael Rodrigues,Botafogo,2016,0,25,5,0
+Marcos Barbosa,Botafogo,2016,21,35,7,0
+Bruno Oliveira,Botafogo,2016,15,21,7,0
+Felipe Lima,Botafogo,2016,8,33,3,1
+Diego Nascimento,Botafogo,2016,11,24,8,0
+Andre Costa,Botafogo,2016,3,27,5,0
+Leo Gomes,Botafogo,2016,1,14,4,0
+Gustavo Moreira,Botafogo,2016,12,15,5,0
+Thiago Santos,Botafogo,2016,13,17,1,1
+Henrique Ribeiro,Botafogo,2016,17,25,3,0
+Mateus Mendes,Botafogo,2016,4,22,7,0
+Paulo Pereira,Botafogo,2016,16,22,10,0
+Vitor Carvalho,Botafogo,2016,10,32,9,0
+Renato Cardoso,Botafogo,2016,14,20,4,0
+Eduardo Almeida,Botafogo,2016,2,11,7,0
+Caio Martins,Botafogo,2016,3,33,7,0
+Gabriel Silva,Botafogo,2016,2,26,4,3
+Bruno Souza,Botafogo,2017,19,17,4,0
+Felipe Rodrigues,Botafogo,2017,17,17,0,1
+Diego Barbosa,Botafogo,2017,14,32,4,1
+Andre Oliveira,Botafogo,2017,4,24,1,2
+Leo Lima,Botafogo,2017,19,7,2,0
+Gustavo Nascimento,Botafogo,2017,18,23,5,0
+Thiago Costa,Botafogo,2017,15,33,0,0
+Henrique Gomes,Botafogo,2017,19,8,1,0
+Mateus Moreira,Botafogo,2017,9,19,3,1
+Paulo Santos,Botafogo,2017,8,33,10,2
+Vitor Ribeiro,Botafogo,2017,11,23,8,0
+Renato Mendes,Botafogo,2017,7,21,1,1
+Eduardo Pereira,Botafogo,2017,12,15,10,0
+Caio Carvalho,Botafogo,2017,13,8,5,0
+Gabriel Cardoso,Botafogo,2017,4,33,1,0
+Arthur Almeida,Botafogo,2017,13,33,6,0
+Bernardo Martins,Botafogo,2017,10,11,9,0
+Davi Silva,Botafogo,2017,7,29,3,0
+Andre Souza,Botafogo,2018,18,27,2,0
+Leo Rodrigues,Botafogo,2018,11,31,0,0
+Gustavo Barbosa,Botafogo,2018,14,33,6,0
+Thiago Oliveira,Botafogo,2018,0,4,9,0
+Henrique Lima,Botafogo,2018,9,13,1,1
+Mateus Nascimento,Botafogo,2018,4,14,9,1
+Paulo Costa,Botafogo,2018,4,34,10,0
+Vitor Gomes,Botafogo,2018,2,13,8,0
+Renato Moreira,Botafogo,2018,20,33,5,0
+Eduardo Santos,Botafogo,2018,4,20,8,1
+Caio Ribeiro,Botafogo,2018,5,30,2,0
+Gabriel Mendes,Botafogo,2018,7,18,6,1
+Arthur Pereira,Botafogo,2018,17,31,2,0
+Bernardo Carvalho,Botafogo,2018,9,7,7,0
+Davi Cardoso,Botafogo,2018,16,24,3,1
+Enzo Almeida,Botafogo,2018,12,22,1,2
+Heitor Martins,Botafogo,2018,6,27,2,0
+Murilo Silva,Botafogo,2018,18,21,4,0
+Thiago Souza,Botafogo,2019,15,14,4,0
+Henrique Rodrigues,Botafogo,2019,4,26,1,0
+Mateus Barbosa,Botafogo,2019,10,23,0,0
+Paulo Oliveira,Botafogo,2019,11,18,1,2
+Vitor Lima,Botafogo,2019,6,24,9,0
+Renato Nascimento,Botafogo,2019,14,5,10,0
+Eduardo Costa,Botafogo,2019,4,12,0,0
+Caio Gomes,Botafogo,2019,12,23,2,0
+Gabriel Moreira,Botafogo,2019,9,24,10,1
+Arthur Santos,Botafogo,2019,22,15,7,0
+Bernardo Ribeiro,Botafogo,2019,20,23,0,1
+Davi Mendes,Botafogo,2019,19,35,6,1
+Enzo Pereira,Botafogo,2019,20,24,1,1
+Heitor Carvalho,Botafogo,2019,13,26,8,0
+Murilo Cardoso,Botafogo,2019,12,32,2,1
+Nicolas Almeida,Botafogo,2019,19,13,6,0
+Samuel Martins,Botafogo,2019,0,5,6,1
+Vinicius Silva,Botafogo,2019,2,9,5,0
+Paulo Souza,Botafogo,2020,9,30,5,2
+Vitor Rodrigues,Botafogo,2020,5,14,0,0
+Renato Barbosa,Botafogo,2020,10,10,10,0
+Eduardo Oliveira,Botafogo,2020,3,3,0,0
+Caio Lima,Botafogo,2020,14,17,6,2
+Gabriel Nascimento,Botafogo,2020,13,31,8,1
+Arthur Costa,Botafogo,2020,2,28,5,1
+Bernardo Gomes,Botafogo,2020,5,17,7,0
+Davi Moreira,Botafogo,2020,20,8,1,1
+Enzo Santos,Botafogo,2020,18,8,8,0
+Heitor Ribeiro,Botafogo,2020,10,9,2,0
+Murilo Mendes,Botafogo,2020,14,9,4,2
+Nicolas Pereira,Botafogo,2020,16,8,4,2
+Samuel Carvalho,Botafogo,2020,21,12,7,0
+Vinicius Cardoso,Botafogo,2020,16,26,3,1
+Joao Almeida,Botafogo,2020,10,4,3,0
+Pedro Martins,Botafogo,2020,14,10,8,0
+Carlos Silva,Botafogo,2020,20,11,1,0
+Eduardo Souza,Botafogo,2021,17,8,10,0
+Caio Rodrigues,Botafogo,2021,1,17,2,0
+Gabriel Barbosa,Botafogo,2021,2,29,9,2
+Arthur Oliveira,Botafogo,2021,4,14,9,0
+Bernardo Lima,Botafogo,2021,3,27,4,1
+Davi Nascimento,Botafogo,2021,5,6,5,0
+Enzo Costa,Botafogo,2021,13,29,2,0
+Heitor Gomes,Botafogo,2021,2,10,7,0
+Murilo Moreira,Botafogo,2021,7,16,6,1
+Nicolas Santos,Botafogo,2021,10,24,2,0
+Samuel Ribeiro,Botafogo,2021,11,31,10,0
+Vinicius Mendes,Botafogo,2021,2,5,1,0
+Joao Pereira,Botafogo,2021,17,34,1,0
+Pedro Carvalho,Botafogo,2021,12,20,7,0
+Carlos Cardoso,Botafogo,2021,19,28,10,0
+Lucas Almeida,Botafogo,2021,5,29,1,0
+Rafael Martins,Botafogo,2021,19,31,1,0
+Marcos Silva,Botafogo,2021,16,6,3,0
+Arthur Souza,Botafogo,2022,8,8,9,1
+Bernardo Rodrigues,Botafogo,2022,4,35,2,0
+Davi Barbosa,Botafogo,2022,20,10,7,0
+Enzo Oliveira,Botafogo,2022,20,18,6,0
+Heitor Lima,Botafogo,2022,11,10,0,1
+Murilo Nascimento,Botafogo,2022,8,32,10,0
+Nicolas Costa,Botafogo,2022,16,30,4,0
+Samuel Gomes,Botafogo,2022,20,5,1,2
+Vinicius Moreira,Botafogo,2022,6,19,10,2
+Joao Santos,Botafogo,2022,17,3,1,0
+Pedro Ribeiro,Botafogo,2022,2,4,10,0
+Carlos Mendes,Botafogo,2022,8,23,5,0
+Lucas Pereira,Botafogo,2022,20,7,6,0
+Rafael Carvalho,Botafogo,2022,14,6,0,1
+Marcos Cardoso,Botafogo,2022,19,35,8,1
+Bruno Almeida,Botafogo,2022,16,17,0,1
+Felipe Martins,Botafogo,2022,10,5,2,1
+Diego Silva,Botafogo,2022,19,27,9,0
+Enzo Souza,Botafogo,2023,20,25,5,0
+Heitor Rodrigues,Botafogo,2023,10,14,4,1
+Murilo Barbosa,Botafogo,2023,3,26,10,1
+Nicolas Oliveira,Botafogo,2023,3,17,10,1
+Samuel Lima,Botafogo,2023,8,26,2,0
+Vinicius Nascimento,Botafogo,2023,16,5,5,0
+Joao Costa,Botafogo,2023,11,9,4,0
+Pedro Gomes,Botafogo,2023,8,21,8,0
+Carlos Moreira,Botafogo,2023,15,16,2,1
+Lucas Santos,Botafogo,2023,13,29,10,0
+Rafael Ribeiro,Botafogo,2023,7,10,4,1
+Marcos Mendes,Botafogo,2023,2,34,5,1
+Bruno Pereira,Botafogo,2023,16,6,4,2
+Felipe Carvalho,Botafogo,2023,3,33,0,2
+Diego Cardoso,Botafogo,2023,8,25,4,0
+Andre Almeida,Botafogo,2023,14,9,6,1
+Leo Martins,Botafogo,2023,20,30,7,0
+Gustavo Silva,Botafogo,2023,7,18,3,0
+Nicolas Souza,Botafogo,2024,12,25,2,1
+Samuel Rodrigues,Botafogo,2024,21,35,5,0
+Vinicius Barbosa,Botafogo,2024,4,27,10,0
+Joao Oliveira,Botafogo,2024,13,19,1,1
+Pedro Lima,Botafogo,2024,0,8,5,1
+Carlos Nascimento,Botafogo,2024,10,33,5,0
+Lucas Costa,Botafogo,2024,21,32,5,1
+Rafael Gomes,Botafogo,2024,20,17,10,0
+Marcos Moreira,Botafogo,2024,11,5,6,1
+Bruno Santos,Botafogo,2024,15,11,0,0
+Felipe Ribeiro,Botafogo,2024,5,22,3,0
+Diego Mendes,Botafogo,2024,11,29,0,1
+Andre Pereira,Botafogo,2024,16,24,9,0
+Leo Carvalho,Botafogo,2024,4,24,7,1
+Gustavo Cardoso,Botafogo,2024,3,27,5,2
+Thiago Almeida,Botafogo,2024,9,21,0,0
+Henrique Martins,Botafogo,2024,17,9,3,0
+Mateus Silva,Botafogo,2024,6,22,6,0
+Joao Santos,Gremio,2015,9,10,10,1
+Pedro Ribeiro,Gremio,2015,2,35,7,0
+Carlos Mendes,Gremio,2015,15,31,9,0
+Lucas Pereira,Gremio,2015,17,18,7,0
+Rafael Carvalho,Gremio,2015,8,33,7,0
+Marcos Cardoso,Gremio,2015,3,30,4,0
+Bruno Almeida,Gremio,2015,11,29,8,0
+Felipe Martins,Gremio,2015,11,33,1,0
+Diego Silva,Gremio,2015,12,33,2,0
+Andre Ferreira,Gremio,2015,5,27,6,0
+Leo Araujo,Gremio,2015,12,4,7,0
+Gustavo Souza,Gremio,2015,7,7,7,1
+Thiago Rodrigues,Gremio,2015,18,17,1,0
+Henrique Barbosa,Gremio,2015,1,20,1,0
+Mateus Oliveira,Gremio,2015,19,26,1,0
+Paulo Lima,Gremio,2015,12,13,1,0
+Vitor Nascimento,Gremio,2015,22,28,0,0
+Renato Costa,Gremio,2015,13,3,8,1
+Lucas Santos,Gremio,2016,22,5,9,0
+Rafael Ribeiro,Gremio,2016,4,22,10,0
+Marcos Mendes,Gremio,2016,22,23,5,0
+Bruno Pereira,Gremio,2016,5,19,10,1
+Felipe Carvalho,Gremio,2016,11,35,4,1
+Diego Cardoso,Gremio,2016,12,23,5,0
+Andre Almeida,Gremio,2016,9,4,8,0
+Leo Martins,Gremio,2016,20,32,1,0
+Gustavo Silva,Gremio,2016,3,9,8,2
+Thiago Ferreira,Gremio,2016,17,15,2,0
+Henrique Araujo,Gremio,2016,13,3,7,0
+Mateus Souza,Gremio,2016,13,11,7,0
+Paulo Rodrigues,Gremio,2016,4,25,10,0
+Vitor Barbosa,Gremio,2016,13,14,0,1
+Renato Oliveira,Gremio,2016,19,8,4,0
+Eduardo Lima,Gremio,2016,12,23,10,0
+Caio Nascimento,Gremio,2016,2,35,9,1
+Gabriel Costa,Gremio,2016,9,11,5,0
+Bruno Santos,Gremio,2017,15,20,6,0
+Felipe Ribeiro,Gremio,2017,16,3,7,0
+Diego Mendes,Gremio,2017,8,33,5,0
+Andre Pereira,Gremio,2017,19,34,8,0
+Leo Carvalho,Gremio,2017,17,3,10,2
+Gustavo Cardoso,Gremio,2017,16,25,1,0
+Thiago Almeida,Gremio,2017,1,17,0,0
+Henrique Martins,Gremio,2017,19,25,6,0
+Mateus Silva,Gremio,2017,10,6,5,1
+Paulo Ferreira,Gremio,2017,10,32,2,0
+Vitor Araujo,Gremio,2017,20,33,9,0
+Renato Souza,Gremio,2017,0,27,9,0
+Eduardo Rodrigues,Gremio,2017,12,34,0,2
+Caio Barbosa,Gremio,2017,2,10,3,2
+Gabriel Oliveira,Gremio,2017,2,12,2,0
+Arthur Lima,Gremio,2017,4,5,8,0
+Bernardo Nascimento,Gremio,2017,12,32,3,2
+Davi Costa,Gremio,2017,4,17,5,2
+Andre Santos,Gremio,2018,19,15,10,1
+Leo Ribeiro,Gremio,2018,3,19,3,0
+Gustavo Mendes,Gremio,2018,19,18,9,2
+Thiago Pereira,Gremio,2018,4,6,7,1
+Henrique Carvalho,Gremio,2018,7,34,7,1
+Mateus Cardoso,Gremio,2018,9,35,9,1
+Paulo Almeida,Gremio,2018,17,3,5,1
+Vitor Martins,Gremio,2018,6,20,0,1
+Renato Silva,Gremio,2018,18,9,9,0
+Eduardo Ferreira,Gremio,2018,9,11,9,1
+Caio Araujo,Gremio,2018,11,13,4,0
+Gabriel Souza,Gremio,2018,0,20,4,0
+Arthur Rodrigues,Gremio,2018,19,35,5,1
+Bernardo Barbosa,Gremio,2018,1,24,9,0
+Davi Oliveira,Gremio,2018,10,22,7,0
+Enzo Lima,Gremio,2018,16,28,8,0
+Heitor Nascimento,Gremio,2018,17,34,7,0
+Murilo Costa,Gremio,2018,6,26,0,2
+Thiago Santos,Gremio,2019,20,18,3,0
+Henrique Ribeiro,Gremio,2019,11,14,4,2
+Mateus Mendes,Gremio,2019,19,27,3,0
+Paulo Pereira,Gremio,2019,2,4,6,0
+Vitor Carvalho,Gremio,2019,10,7,3,1
+Renato Cardoso,Gremio,2019,19,18,6,0
+Eduardo Almeida,Gremio,2019,8,34,6,1
+Caio Martins,Gremio,2019,11,9,4,0
+Gabriel Silva,Gremio,2019,14,16,2,1
+Arthur Ferreira,Gremio,2019,5,21,10,2
+Bernardo Araujo,Gremio,2019,3,32,9,1
+Davi Souza,Gremio,2019,0,5,2,1
+Enzo Rodrigues,Gremio,2019,21,4,0,0
+Heitor Barbosa,Gremio,2019,0,33,3,0
+Murilo Oliveira,Gremio,2019,5,16,6,0
+Nicolas Lima,Gremio,2019,13,31,0,0
+Samuel Nascimento,Gremio,2019,12,30,10,0
+Vinicius Costa,Gremio,2019,5,17,2,1
+Paulo Santos,Gremio,2020,11,15,1,0
+Vitor Ribeiro,Gremio,2020,14,33,1,0
+Renato Mendes,Gremio,2020,16,23,2,0
+Eduardo Pereira,Gremio,2020,8,35,1,2
+Caio Carvalho,Gremio,2020,7,14,2,0
+Gabriel Cardoso,Gremio,2020,5,12,9,0
+Arthur Almeida,Gremio,2020,22,16,5,0
+Bernardo Martins,Gremio,2020,13,20,2,1
+Davi Silva,Gremio,2020,8,10,0,1
+Enzo Ferreira,Gremio,2020,1,35,3,0
+Heitor Araujo,Gremio,2020,14,11,1,0
+Murilo Souza,Gremio,2020,5,21,5,0
+Nicolas Rodrigues,Gremio,2020,6,27,3,0
+Samuel Barbosa,Gremio,2020,7,5,5,0
+Vinicius Oliveira,Gremio,2020,3,17,2,0
+Joao Lima,Gremio,2020,20,6,0,0
+Pedro Nascimento,Gremio,2020,22,5,2,1
+Carlos Costa,Gremio,2020,17,3,7,0
+Eduardo Santos,Gremio,2021,19,35,6,1
+Caio Ribeiro,Gremio,2021,4,7,7,0
+Gabriel Mendes,Gremio,2021,6,32,10,0
+Arthur Pereira,Gremio,2021,6,34,9,0
+Bernardo Carvalho,Gremio,2021,8,35,3,0
+Davi Cardoso,Gremio,2021,12,30,5,1
+Enzo Almeida,Gremio,2021,3,34,0,3
+Heitor Martins,Gremio,2021,19,21,6,0
+Murilo Silva,Gremio,2021,11,23,7,0
+Nicolas Ferreira,Gremio,2021,13,23,2,2
+Samuel Araujo,Gremio,2021,14,17,1,0
+Vinicius Souza,Gremio,2021,15,18,9,0
+Joao Rodrigues,Gremio,2021,8,6,2,0
+Pedro Barbosa,Gremio,2021,3,32,0,0
+Carlos Oliveira,Gremio,2021,1,7,0,0
+Lucas Lima,Gremio,2021,10,4,6,2
+Rafael Nascimento,Gremio,2021,17,19,3,0
+Marcos Costa,Gremio,2021,16,3,6,0
+Arthur Santos,Gremio,2022,4,16,2,1
+Bernardo Ribeiro,Gremio,2022,2,7,6,0
+Davi Mendes,Gremio,2022,3,13,3,1
+Enzo Pereira,Gremio,2022,2,16,10,0
+Heitor Carvalho,Gremio,2022,21,21,10,0
+Murilo Cardoso,Gremio,2022,9,35,6,0
+Nicolas Almeida,Gremio,2022,11,22,3,1
+Samuel Martins,Gremio,2022,14,23,3,0
+Vinicius Silva,Gremio,2022,21,6,5,0
+Joao Ferreira,Gremio,2022,14,7,8,0
+Pedro Araujo,Gremio,2022,14,5,4,0
+Carlos Souza,Gremio,2022,21,6,9,0
+Lucas Rodrigues,Gremio,2022,15,10,0,1
+Rafael Barbosa,Gremio,2022,17,20,5,2
+Marcos Oliveira,Gremio,2022,0,14,3,1
+Bruno Lima,Gremio,2022,20,20,10,1
+Felipe Nascimento,Gremio,2022,18,6,4,0
+Diego Costa,Gremio,2022,9,6,3,0
+Enzo Santos,Gremio,2023,4,5,9,1
+Heitor Ribeiro,Gremio,2023,3,21,6,1
+Murilo Mendes,Gremio,2023,14,14,6,0
+Nicolas Pereira,Gremio,2023,8,8,8,1
+Samuel Carvalho,Gremio,2023,19,4,9,1
+Vinicius Cardoso,Gremio,2023,22,29,4,1
+Joao Almeida,Gremio,2023,22,19,9,0
+Pedro Martins,Gremio,2023,14,25,1,0
+Carlos Silva,Gremio,2023,7,17,3,0
+Lucas Ferreira,Gremio,2023,1,34,1,0
+Rafael Araujo,Gremio,2023,11,29,5,0
+Marcos Souza,Gremio,2023,1,18,5,0
+Bruno Rodrigues,Gremio,2023,14,34,9,0
+Felipe Barbosa,Gremio,2023,18,28,8,0
+Diego Oliveira,Gremio,2023,2,8,6,0
+Andre Lima,Gremio,2023,17,4,1,1
+Leo Nascimento,Gremio,2023,11,13,6,1
+Gustavo Costa,Gremio,2023,5,6,8,1
+Nicolas Santos,Gremio,2024,20,15,6,0
+Samuel Ribeiro,Gremio,2024,12,8,9,0
+Vinicius Mendes,Gremio,2024,4,35,9,0
+Joao Pereira,Gremio,2024,5,3,0,0
+Pedro Carvalho,Gremio,2024,9,33,0,0
+Carlos Cardoso,Gremio,2024,12,10,8,0
+Lucas Almeida,Gremio,2024,5,17,8,0
+Rafael Martins,Gremio,2024,14,4,8,0
+Marcos Silva,Gremio,2024,14,13,4,0
+Bruno Ferreira,Gremio,2024,14,31,1,0
+Felipe Araujo,Gremio,2024,15,3,4,0
+Diego Souza,Gremio,2024,0,22,7,0
+Andre Rodrigues,Gremio,2024,17,32,1,2
+Leo Barbosa,Gremio,2024,10,25,7,0
+Gustavo Oliveira,Gremio,2024,9,6,9,1
+Thiago Lima,Gremio,2024,0,20,1,0
+Henrique Nascimento,Gremio,2024,8,35,3,0
+Mateus Costa,Gremio,2024,13,10,9,0
+Joao Ferreira,Internacional,2015,1,17,5,0
+Pedro Araujo,Internacional,2015,20,18,10,0
+Carlos Souza,Internacional,2015,12,26,5,0
+Lucas Rodrigues,Internacional,2015,10,35,10,0
+Rafael Barbosa,Internacional,2015,19,17,4,0
+Marcos Oliveira,Internacional,2015,3,26,1,1
+Bruno Lima,Internacional,2015,18,26,0,0
+Felipe Nascimento,Internacional,2015,21,9,0,0
+Diego Costa,Internacional,2015,19,15,5,0
+Andre Gomes,Internacional,2015,21,20,0,0
+Leo Moreira,Internacional,2015,10,13,8,0
+Gustavo Santos,Internacional,2015,11,24,9,1
+Thiago Ribeiro,Internacional,2015,16,24,8,0
+Henrique Mendes,Internacional,2015,17,32,7,2
+Mateus Pereira,Internacional,2015,10,25,9,0
+Paulo Carvalho,Internacional,2015,3,11,4,0
+Vitor Cardoso,Internacional,2015,12,20,4,0
+Renato Almeida,Internacional,2015,15,16,10,0
+Lucas Ferreira,Internacional,2016,19,6,9,0
+Rafael Araujo,Internacional,2016,5,9,7,0
+Marcos Souza,Internacional,2016,0,35,9,0
+Bruno Rodrigues,Internacional,2016,15,31,10,1
+Felipe Barbosa,Internacional,2016,12,34,6,0
+Diego Oliveira,Internacional,2016,22,26,1,2
+Andre Lima,Internacional,2016,19,30,7,0
+Leo Nascimento,Internacional,2016,5,26,4,1
+Gustavo Costa,Internacional,2016,16,21,7,0
+Thiago Gomes,Internacional,2016,11,23,1,1
+Henrique Moreira,Internacional,2016,11,3,3,0
+Mateus Santos,Internacional,2016,19,5,9,0
+Paulo Ribeiro,Internacional,2016,5,19,6,0
+Vitor Mendes,Internacional,2016,0,33,8,0
+Renato Pereira,Internacional,2016,9,32,8,0
+Eduardo Carvalho,Internacional,2016,12,24,1,0
+Caio Cardoso,Internacional,2016,14,20,0,1
+Gabriel Almeida,Internacional,2016,19,28,10,0
+Bruno Ferreira,Internacional,2017,22,4,8,2
+Felipe Araujo,Internacional,2017,15,33,3,0
+Diego Souza,Internacional,2017,11,18,8,0
+Andre Rodrigues,Internacional,2017,8,10,3,0
+Leo Barbosa,Internacional,2017,17,3,10,0
+Gustavo Oliveira,Internacional,2017,11,30,8,0
+Thiago Lima,Internacional,2017,16,29,9,1
+Henrique Nascimento,Internacional,2017,2,30,9,0
+Mateus Costa,Internacional,2017,13,33,4,0
+Paulo Gomes,Internacional,2017,12,28,5,0
+Vitor Moreira,Internacional,2017,0,18,9,0
+Renato Santos,Internacional,2017,9,32,10,0
+Eduardo Ribeiro,Internacional,2017,4,23,10,0
+Caio Mendes,Internacional,2017,0,25,1,0
+Gabriel Pereira,Internacional,2017,15,7,0,0
+Arthur Carvalho,Internacional,2017,0,27,1,0
+Bernardo Cardoso,Internacional,2017,9,22,10,0
+Davi Almeida,Internacional,2017,17,15,1,0
+Andre Ferreira,Internacional,2018,12,16,10,2
+Leo Araujo,Internacional,2018,18,31,7,0
+Gustavo Souza,Internacional,2018,21,34,10,2
+Thiago Rodrigues,Internacional,2018,20,31,4,1
+Henrique Barbosa,Internacional,2018,10,10,1,0
+Mateus Oliveira,Internacional,2018,11,33,5,1
+Paulo Lima,Internacional,2018,0,12,9,0
+Vitor Nascimento,Internacional,2018,7,31,6,0
+Renato Costa,Internacional,2018,11,15,4,0
+Eduardo Gomes,Internacional,2018,9,27,5,0
+Caio Moreira,Internacional,2018,2,35,0,0
+Gabriel Santos,Internacional,2018,2,22,7,0
+Arthur Ribeiro,Internacional,2018,8,24,6,1
+Bernardo Mendes,Internacional,2018,6,6,8,0
+Davi Pereira,Internacional,2018,17,9,3,1
+Enzo Carvalho,Internacional,2018,9,10,5,0
+Heitor Cardoso,Internacional,2018,2,18,10,0
+Murilo Almeida,Internacional,2018,18,20,8,0
+Thiago Ferreira,Internacional,2019,19,13,3,0
+Henrique Araujo,Internacional,2019,21,20,3,1
+Mateus Souza,Internacional,2019,5,28,7,0
+Paulo Rodrigues,Internacional,2019,11,16,1,0
+Vitor Barbosa,Internacional,2019,15,32,6,0
+Renato Oliveira,Internacional,2019,16,22,7,1
+Eduardo Lima,Internacional,2019,19,28,1,0
+Caio Nascimento,Internacional,2019,21,22,2,2
+Gabriel Costa,Internacional,2019,18,20,9,0
+Arthur Gomes,Internacional,2019,1,29,2,1
+Bernardo Moreira,Internacional,2019,8,16,6,0
+Davi Santos,Internacional,2019,13,18,3,1
+Enzo Ribeiro,Internacional,2019,12,16,1,0
+Heitor Mendes,Internacional,2019,8,11,1,0
+Murilo Pereira,Internacional,2019,13,32,9,1
+Nicolas Carvalho,Internacional,2019,16,10,3,1
+Samuel Cardoso,Internacional,2019,3,31,3,1
+Vinicius Almeida,Internacional,2019,16,32,5,1
+Paulo Ferreira,Internacional,2020,6,23,4,1
+Vitor Araujo,Internacional,2020,6,12,5,1
+Renato Souza,Internacional,2020,22,30,8,0
+Eduardo Rodrigues,Internacional,2020,4,32,10,0
+Caio Barbosa,Internacional,2020,20,12,5,1
+Gabriel Oliveira,Internacional,2020,3,24,3,0
+Arthur Lima,Internacional,2020,10,7,2,0
+Bernardo Nascimento,Internacional,2020,22,17,9,0
+Davi Costa,Internacional,2020,17,11,5,0
+Enzo Gomes,Internacional,2020,11,30,3,1
+Heitor Moreira,Internacional,2020,8,16,4,0
+Murilo Santos,Internacional,2020,8,26,3,0
+Nicolas Ribeiro,Internacional,2020,15,18,6,0
+Samuel Mendes,Internacional,2020,8,6,6,0
+Vinicius Pereira,Internacional,2020,22,8,5,2
+Joao Carvalho,Internacional,2020,10,20,6,1
+Pedro Cardoso,Internacional,2020,21,24,0,0
+Carlos Almeida,Internacional,2020,20,9,9,1
+Eduardo Ferreira,Internacional,2021,14,30,9,0
+Caio Araujo,Internacional,2021,16,3,6,0
+Gabriel Souza,Internacional,2021,11,4,6,1
+Arthur Rodrigues,Internacional,2021,12,9,3,0
+Bernardo Barbosa,Internacional,2021,10,13,1,0
+Davi Oliveira,Internacional,2021,9,25,0,1
+Enzo Lima,Internacional,2021,15,35,0,0
+Heitor Nascimento,Internacional,2021,1,35,9,0
+Murilo Costa,Internacional,2021,10,22,2,1
+Nicolas Gomes,Internacional,2021,12,10,10,0
+Samuel Moreira,Internacional,2021,20,24,5,1
+Vinicius Santos,Internacional,2021,0,23,2,0
+Joao Ribeiro,Internacional,2021,18,32,3,1
+Pedro Mendes,Internacional,2021,4,7,9,0
+Carlos Pereira,Internacional,2021,18,9,2,0
+Lucas Carvalho,Internacional,2021,12,29,9,0
+Rafael Cardoso,Internacional,2021,8,26,4,0
+Marcos Almeida,Internacional,2021,6,13,9,1
+Arthur Ferreira,Internacional,2022,10,24,5,0
+Bernardo Araujo,Internacional,2022,7,20,2,2
+Davi Souza,Internacional,2022,12,6,4,0
+Enzo Rodrigues,Internacional,2022,0,29,8,0
+Heitor Barbosa,Internacional,2022,2,22,7,0
+Murilo Oliveira,Internacional,2022,19,3,0,0
+Nicolas Lima,Internacional,2022,12,3,6,0
+Samuel Nascimento,Internacional,2022,22,9,9,0
+Vinicius Costa,Internacional,2022,0,30,4,0
+Joao Gomes,Internacional,2022,12,24,1,0
+Pedro Moreira,Internacional,2022,20,13,7,1
+Carlos Santos,Internacional,2022,0,3,5,0
+Lucas Ribeiro,Internacional,2022,12,22,8,1
+Rafael Mendes,Internacional,2022,10,34,0,0
+Marcos Pereira,Internacional,2022,16,23,5,1
+Bruno Carvalho,Internacional,2022,21,4,0,0
+Felipe Cardoso,Internacional,2022,4,24,9,0
+Diego Almeida,Internacional,2022,17,21,7,0
+Enzo Ferreira,Internacional,2023,12,9,0,0
+Heitor Araujo,Internacional,2023,13,30,0,0
+Murilo Souza,Internacional,2023,18,29,4,2
+Nicolas Rodrigues,Internacional,2023,11,22,10,0
+Samuel Barbosa,Internacional,2023,15,8,10,1
+Vinicius Oliveira,Internacional,2023,15,26,3,0
+Joao Lima,Internacional,2023,9,4,5,0
+Pedro Nascimento,Internacional,2023,21,20,0,0
+Carlos Costa,Internacional,2023,9,20,7,0
+Lucas Gomes,Internacional,2023,14,22,4,1
+Rafael Moreira,Internacional,2023,15,22,0,0
+Marcos Santos,Internacional,2023,20,28,9,1
+Bruno Ribeiro,Internacional,2023,4,12,7,1
+Felipe Mendes,Internacional,2023,11,34,3,0
+Diego Pereira,Internacional,2023,2,6,2,2
+Andre Carvalho,Internacional,2023,1,20,0,1
+Leo Cardoso,Internacional,2023,13,19,6,2
+Gustavo Almeida,Internacional,2023,21,34,8,0
+Nicolas Ferreira,Internacional,2024,15,10,10,0
+Samuel Araujo,Internacional,2024,9,34,9,0
+Vinicius Souza,Internacional,2024,20,3,1,2
+Joao Rodrigues,Internacional,2024,11,10,3,0
+Pedro Barbosa,Internacional,2024,0,26,5,1
+Carlos Oliveira,Internacional,2024,17,15,5,0
+Lucas Lima,Internacional,2024,8,12,9,0
+Rafael Nascimento,Internacional,2024,15,26,5,0
+Marcos Costa,Internacional,2024,9,30,8,0
+Bruno Gomes,Internacional,2024,9,12,2,0
+Felipe Moreira,Internacional,2024,8,25,6,1
+Diego Santos,Internacional,2024,4,9,4,0
+Andre Ribeiro,Internacional,2024,16,11,2,3
+Leo Mendes,Internacional,2024,14,8,9,0
+Gustavo Pereira,Internacional,2024,12,28,9,0
+Thiago Carvalho,Internacional,2024,8,30,1,1
+Henrique Cardoso,Internacional,2024,10,32,3,0
+Mateus Almeida,Internacional,2024,21,20,4,0
+Joao Gomes,Atletico Mineiro,2015,12,21,4,0
+Pedro Moreira,Atletico Mineiro,2015,17,35,5,1
+Carlos Santos,Atletico Mineiro,2015,1,24,0,0
+Lucas Ribeiro,Atletico Mineiro,2015,6,21,2,0
+Rafael Mendes,Atletico Mineiro,2015,7,19,8,1
+Marcos Pereira,Atletico Mineiro,2015,22,9,0,2
+Bruno Carvalho,Atletico Mineiro,2015,12,26,8,0
+Felipe Cardoso,Atletico Mineiro,2015,6,23,8,0
+Diego Almeida,Atletico Mineiro,2015,0,35,7,0
+Andre Martins,Atletico Mineiro,2015,9,27,9,0
+Leo Silva,Atletico Mineiro,2015,8,18,9,1
+Gustavo Ferreira,Atletico Mineiro,2015,14,3,4,0
+Thiago Araujo,Atletico Mineiro,2015,21,28,2,0
+Henrique Souza,Atletico Mineiro,2015,22,16,2,2
+Mateus Rodrigues,Atletico Mineiro,2015,3,3,10,1
+Paulo Barbosa,Atletico Mineiro,2015,20,27,2,0
+Vitor Oliveira,Atletico Mineiro,2015,21,22,10,0
+Renato Lima,Atletico Mineiro,2015,10,9,9,1
+Lucas Gomes,Atletico Mineiro,2016,6,23,2,0
+Rafael Moreira,Atletico Mineiro,2016,11,28,10,0
+Marcos Santos,Atletico Mineiro,2016,20,9,9,2
+Bruno Ribeiro,Atletico Mineiro,2016,10,28,3,0
+Felipe Mendes,Atletico Mineiro,2016,15,25,1,0
+Diego Pereira,Atletico Mineiro,2016,4,35,0,0
+Andre Carvalho,Atletico Mineiro,2016,11,4,7,2
+Leo Cardoso,Atletico Mineiro,2016,1,18,2,0
+Gustavo Almeida,Atletico Mineiro,2016,15,32,6,0
+Thiago Martins,Atletico Mineiro,2016,19,25,9,0
+Henrique Silva,Atletico Mineiro,2016,12,17,2,0
+Mateus Ferreira,Atletico Mineiro,2016,0,14,0,2
+Paulo Araujo,Atletico Mineiro,2016,14,14,4,0
+Vitor Souza,Atletico Mineiro,2016,10,26,5,0
+Renato Rodrigues,Atletico Mineiro,2016,1,21,10,0
+Eduardo Barbosa,Atletico Mineiro,2016,1,32,0,0
+Caio Oliveira,Atletico Mineiro,2016,12,31,10,0
+Gabriel Lima,Atletico Mineiro,2016,17,7,5,1
+Bruno Gomes,Atletico Mineiro,2017,1,3,0,0
+Felipe Moreira,Atletico Mineiro,2017,17,16,1,0
+Diego Santos,Atletico Mineiro,2017,16,26,1,1
+Andre Ribeiro,Atletico Mineiro,2017,12,7,7,1
+Leo Mendes,Atletico Mineiro,2017,19,24,6,0
+Gustavo Pereira,Atletico Mineiro,2017,21,9,4,0
+Thiago Carvalho,Atletico Mineiro,2017,8,33,4,1
+Henrique Cardoso,Atletico Mineiro,2017,7,20,5,1
+Mateus Almeida,Atletico Mineiro,2017,12,18,7,1
+Paulo Martins,Atletico Mineiro,2017,13,11,8,1
+Vitor Silva,Atletico Mineiro,2017,5,31,8,1
+Renato Ferreira,Atletico Mineiro,2017,10,4,2,2
+Eduardo Araujo,Atletico Mineiro,2017,8,5,1,2
+Caio Souza,Atletico Mineiro,2017,1,31,8,0
+Gabriel Rodrigues,Atletico Mineiro,2017,21,33,6,1
+Arthur Barbosa,Atletico Mineiro,2017,5,27,9,1
+Bernardo Oliveira,Atletico Mineiro,2017,12,27,6,2
+Davi Lima,Atletico Mineiro,2017,0,6,9,2
+Andre Gomes,Atletico Mineiro,2018,7,13,8,0
+Leo Moreira,Atletico Mineiro,2018,18,32,9,0
+Gustavo Santos,Atletico Mineiro,2018,20,8,6,1
+Thiago Ribeiro,Atletico Mineiro,2018,20,27,4,1
+Henrique Mendes,Atletico Mineiro,2018,19,13,1,0
+Mateus Pereira,Atletico Mineiro,2018,16,3,9,1
+Paulo Carvalho,Atletico Mineiro,2018,8,27,4,2
+Vitor Cardoso,Atletico Mineiro,2018,0,32,7,1
+Renato Almeida,Atletico Mineiro,2018,20,10,8,0
+Eduardo Martins,Atletico Mineiro,2018,15,34,3,0
+Caio Silva,Atletico Mineiro,2018,4,34,3,0
+Gabriel Ferreira,Atletico Mineiro,2018,8,8,5,0
+Arthur Araujo,Atletico Mineiro,2018,16,18,7,0
+Bernardo Souza,Atletico Mineiro,2018,5,9,9,0
+Davi Rodrigues,Atletico Mineiro,2018,8,25,4,1
+Enzo Barbosa,Atletico Mineiro,2018,13,6,5,2
+Heitor Oliveira,Atletico Mineiro,2018,1,12,1,0
+Murilo Lima,Atletico Mineiro,2018,11,25,2,1
+Thiago Gomes,Atletico Mineiro,2019,5,25,4,0
+Henrique Moreira,Atletico Mineiro,2019,4,20,3,1
+Mateus Santos,Atletico Mineiro,2019,9,27,1,1
+Paulo Ribeiro,Atletico Mineiro,2019,4,8,7,2
+Vitor Mendes,Atletico Mineiro,2019,21,17,2,0
+Renato Pereira,Atletico Mineiro,2019,16,16,8,0
+Eduardo Carvalho,Atletico Mineiro,2019,8,9,0,0
+Caio Cardoso,Atletico Mineiro,2019,0,13,9,0
+Gabriel Almeida,Atletico Mineiro,2019,19,10,0,2
+Arthur Martins,Atletico Mineiro,2019,16,12,7,0
+Bernardo Silva,Atletico Mineiro,2019,11,11,10,0
+Davi Ferreira,Atletico Mineiro,2019,11,3,6,0
+Enzo Araujo,Atletico Mineiro,2019,9,32,6,0
+Heitor Souza,Atletico Mineiro,2019,14,5,5,2
+Murilo Rodrigues,Atletico Mineiro,2019,10,10,7,0
+Nicolas Barbosa,Atletico Mineiro,2019,18,34,1,0
+Samuel Oliveira,Atletico Mineiro,2019,6,29,7,0
+Vinicius Lima,Atletico Mineiro,2019,2,12,8,0
+Paulo Gomes,Atletico Mineiro,2020,9,17,6,0
+Vitor Moreira,Atletico Mineiro,2020,22,16,5,0
+Renato Santos,Atletico Mineiro,2020,11,10,4,0
+Eduardo Ribeiro,Atletico Mineiro,2020,22,32,6,0
+Caio Mendes,Atletico Mineiro,2020,0,35,2,0
+Gabriel Pereira,Atletico Mineiro,2020,15,29,8,1
+Arthur Carvalho,Atletico Mineiro,2020,19,15,9,0
+Bernardo Cardoso,Atletico Mineiro,2020,16,18,1,1
+Davi Almeida,Atletico Mineiro,2020,18,33,7,1
+Enzo Martins,Atletico Mineiro,2020,11,26,10,1
+Heitor Silva,Atletico Mineiro,2020,6,8,3,0
+Murilo Ferreira,Atletico Mineiro,2020,18,15,10,0
+Nicolas Araujo,Atletico Mineiro,2020,6,20,1,1
+Samuel Souza,Atletico Mineiro,2020,19,31,0,0
+Vinicius Rodrigues,Atletico Mineiro,2020,11,5,10,0
+Joao Barbosa,Atletico Mineiro,2020,4,15,4,1
+Pedro Oliveira,Atletico Mineiro,2020,11,14,3,0
+Carlos Lima,Atletico Mineiro,2020,12,26,8,0
+Eduardo Gomes,Atletico Mineiro,2021,22,17,1,1
+Caio Moreira,Atletico Mineiro,2021,10,3,5,1
+Gabriel Santos,Atletico Mineiro,2021,8,25,7,1
+Arthur Ribeiro,Atletico Mineiro,2021,17,15,3,0
+Bernardo Mendes,Atletico Mineiro,2021,0,8,0,1
+Davi Pereira,Atletico Mineiro,2021,13,24,1,0
+Enzo Carvalho,Atletico Mineiro,2021,14,32,8,0
+Heitor Cardoso,Atletico Mineiro,2021,16,18,6,1
+Murilo Almeida,Atletico Mineiro,2021,3,22,3,0
+Nicolas Martins,Atletico Mineiro,2021,17,35,5,0
+Samuel Silva,Atletico Mineiro,2021,13,34,7,0
+Vinicius Ferreira,Atletico Mineiro,2021,13,6,2,0
+Joao Araujo,Atletico Mineiro,2021,17,16,5,0
+Pedro Souza,Atletico Mineiro,2021,14,30,0,1
+Carlos Rodrigues,Atletico Mineiro,2021,1,31,4,2
+Lucas Barbosa,Atletico Mineiro,2021,16,10,1,0
+Rafael Oliveira,Atletico Mineiro,2021,9,10,5,0
+Marcos Lima,Atletico Mineiro,2021,17,27,7,0
+Arthur Gomes,Atletico Mineiro,2022,14,6,1,1
+Bernardo Moreira,Atletico Mineiro,2022,18,13,3,0
+Davi Santos,Atletico Mineiro,2022,19,35,7,0
+Enzo Ribeiro,Atletico Mineiro,2022,22,34,0,0
+Heitor Mendes,Atletico Mineiro,2022,9,12,4,1
+Murilo Pereira,Atletico Mineiro,2022,6,35,9,0
+Nicolas Carvalho,Atletico Mineiro,2022,11,31,10,0
+Samuel Cardoso,Atletico Mineiro,2022,5,17,3,0
+Vinicius Almeida,Atletico Mineiro,2022,21,14,10,0
+Joao Martins,Atletico Mineiro,2022,20,18,2,1
+Pedro Silva,Atletico Mineiro,2022,7,8,6,0
+Carlos Ferreira,Atletico Mineiro,2022,21,6,4,0
+Lucas Araujo,Atletico Mineiro,2022,2,21,5,1
+Rafael Souza,Atletico Mineiro,2022,9,19,8,0
+Marcos Rodrigues,Atletico Mineiro,2022,17,13,9,1
+Bruno Barbosa,Atletico Mineiro,2022,15,7,1,0
+Felipe Oliveira,Atletico Mineiro,2022,0,8,0,0
+Diego Lima,Atletico Mineiro,2022,15,6,1,0
+Enzo Gomes,Atletico Mineiro,2023,8,19,9,0
+Heitor Moreira,Atletico Mineiro,2023,22,10,6,0
+Murilo Santos,Atletico Mineiro,2023,1,24,9,1
+Nicolas Ribeiro,Atletico Mineiro,2023,16,34,10,0
+Samuel Mendes,Atletico Mineiro,2023,14,12,6,0
+Vinicius Pereira,Atletico Mineiro,2023,13,15,3,1
+Joao Carvalho,Atletico Mineiro,2023,5,31,6,0
+Pedro Cardoso,Atletico Mineiro,2023,12,17,4,0
+Carlos Almeida,Atletico Mineiro,2023,21,10,4,1
+Lucas Martins,Atletico Mineiro,2023,8,30,10,1
+Rafael Silva,Atletico Mineiro,2023,5,27,0,0
+Marcos Ferreira,Atletico Mineiro,2023,10,22,7,0
+Bruno Araujo,Atletico Mineiro,2023,7,20,3,0
+Felipe Souza,Atletico Mineiro,2023,19,6,1,0
+Diego Rodrigues,Atletico Mineiro,2023,17,9,2,0
+Andre Barbosa,Atletico Mineiro,2023,13,11,9,0
+Leo Oliveira,Atletico Mineiro,2023,17,33,7,0
+Gustavo Lima,Atletico Mineiro,2023,1,10,6,1
+Nicolas Gomes,Atletico Mineiro,2024,9,5,6,0
+Samuel Moreira,Atletico Mineiro,2024,0,15,9,0
+Vinicius Santos,Atletico Mineiro,2024,0,8,5,1
+Joao Ribeiro,Atletico Mineiro,2024,6,19,9,0
+Pedro Mendes,Atletico Mineiro,2024,11,22,5,0
+Carlos Pereira,Atletico Mineiro,2024,16,34,2,0
+Lucas Carvalho,Atletico Mineiro,2024,12,32,0,0
+Rafael Cardoso,Atletico Mineiro,2024,10,26,2,0
+Marcos Almeida,Atletico Mineiro,2024,16,14,3,0
+Bruno Martins,Atletico Mineiro,2024,6,12,10,2
+Felipe Silva,Atletico Mineiro,2024,15,28,4,0
+Diego Ferreira,Atletico Mineiro,2024,6,4,7,0
+Andre Araujo,Atletico Mineiro,2024,0,31,1,1
+Leo Souza,Atletico Mineiro,2024,3,7,10,1
+Gustavo Rodrigues,Atletico Mineiro,2024,11,20,4,0
+Thiago Barbosa,Atletico Mineiro,2024,15,13,7,1
+Henrique Oliveira,Atletico Mineiro,2024,16,32,8,0
+Mateus Lima,Atletico Mineiro,2024,13,25,5,2
+Joao Martins,Cruzeiro,2015,12,33,8,0
+Pedro Silva,Cruzeiro,2015,6,21,8,0
+Carlos Ferreira,Cruzeiro,2015,20,23,5,0
+Lucas Araujo,Cruzeiro,2015,17,5,10,0
+Rafael Souza,Cruzeiro,2015,9,32,5,1
+Marcos Rodrigues,Cruzeiro,2015,19,31,7,0
+Bruno Barbosa,Cruzeiro,2015,19,21,3,0
+Felipe Oliveira,Cruzeiro,2015,7,10,5,1
+Diego Lima,Cruzeiro,2015,22,5,2,0
+Andre Nascimento,Cruzeiro,2015,6,16,2,1
+Leo Costa,Cruzeiro,2015,12,31,1,0
+Gustavo Gomes,Cruzeiro,2015,12,11,2,0
+Thiago Moreira,Cruzeiro,2015,13,33,3,0
+Henrique Santos,Cruzeiro,2015,8,14,5,0
+Mateus Ribeiro,Cruzeiro,2015,10,7,3,0
+Paulo Mendes,Cruzeiro,2015,5,25,5,0
+Vitor Pereira,Cruzeiro,2015,8,34,10,2
+Renato Carvalho,Cruzeiro,2015,18,6,2,0
+Lucas Martins,Cruzeiro,2016,13,10,8,0
+Rafael Silva,Cruzeiro,2016,5,31,7,0
+Marcos Ferreira,Cruzeiro,2016,13,4,0,0
+Bruno Araujo,Cruzeiro,2016,16,35,4,0
+Felipe Souza,Cruzeiro,2016,21,14,7,0
+Diego Rodrigues,Cruzeiro,2016,11,3,0,0
+Andre Barbosa,Cruzeiro,2016,6,10,0,2
+Leo Oliveira,Cruzeiro,2016,16,22,2,1
+Gustavo Lima,Cruzeiro,2016,19,32,2,0
+Thiago Nascimento,Cruzeiro,2016,16,28,7,0
+Henrique Costa,Cruzeiro,2016,15,12,9,1
+Mateus Gomes,Cruzeiro,2016,17,14,0,1
+Paulo Moreira,Cruzeiro,2016,12,27,6,1
+Vitor Santos,Cruzeiro,2016,16,19,4,0
+Renato Ribeiro,Cruzeiro,2016,20,16,8,1
+Eduardo Mendes,Cruzeiro,2016,8,18,0,2
+Caio Pereira,Cruzeiro,2016,10,22,7,0
+Gabriel Carvalho,Cruzeiro,2016,15,6,4,2
+Bruno Martins,Cruzeiro,2017,11,19,8,0
+Felipe Silva,Cruzeiro,2017,2,3,7,0
+Diego Ferreira,Cruzeiro,2017,22,13,3,0
+Andre Araujo,Cruzeiro,2017,1,33,7,0
+Leo Souza,Cruzeiro,2017,1,26,0,0
+Gustavo Rodrigues,Cruzeiro,2017,22,26,0,0
+Thiago Barbosa,Cruzeiro,2017,11,18,4,0
+Henrique Oliveira,Cruzeiro,2017,2,9,10,1
+Mateus Lima,Cruzeiro,2017,5,7,6,1
+Paulo Nascimento,Cruzeiro,2017,0,4,5,2
+Vitor Costa,Cruzeiro,2017,11,24,9,0
+Renato Gomes,Cruzeiro,2017,7,25,2,0
+Eduardo Moreira,Cruzeiro,2017,8,23,10,0
+Caio Santos,Cruzeiro,2017,16,10,3,0
+Gabriel Ribeiro,Cruzeiro,2017,12,14,9,2
+Arthur Mendes,Cruzeiro,2017,8,20,4,0
+Bernardo Pereira,Cruzeiro,2017,6,3,2,0
+Davi Carvalho,Cruzeiro,2017,11,20,10,0
+Andre Martins,Cruzeiro,2018,3,13,2,0
+Leo Silva,Cruzeiro,2018,13,34,10,0
+Gustavo Ferreira,Cruzeiro,2018,21,15,4,0
+Thiago Araujo,Cruzeiro,2018,10,22,6,1
+Henrique Souza,Cruzeiro,2018,1,33,4,2
+Mateus Rodrigues,Cruzeiro,2018,17,32,6,2
+Paulo Barbosa,Cruzeiro,2018,7,31,7,1
+Vitor Oliveira,Cruzeiro,2018,8,19,10,1
+Renato Lima,Cruzeiro,2018,19,12,9,0
+Eduardo Nascimento,Cruzeiro,2018,5,3,7,0
+Caio Costa,Cruzeiro,2018,13,4,8,0
+Gabriel Gomes,Cruzeiro,2018,5,19,9,0
+Arthur Moreira,Cruzeiro,2018,15,9,2,0
+Bernardo Santos,Cruzeiro,2018,4,22,9,1
+Davi Ribeiro,Cruzeiro,2018,6,22,6,0
+Enzo Mendes,Cruzeiro,2018,15,23,7,0
+Heitor Pereira,Cruzeiro,2018,5,15,3,1
+Murilo Carvalho,Cruzeiro,2018,18,18,9,0
+Thiago Martins,Cruzeiro,2019,19,33,4,0
+Henrique Silva,Cruzeiro,2019,11,29,3,0
+Mateus Ferreira,Cruzeiro,2019,17,31,8,0
+Paulo Araujo,Cruzeiro,2019,20,11,0,0
+Vitor Souza,Cruzeiro,2019,16,17,2,0
+Renato Rodrigues,Cruzeiro,2019,9,20,6,0
+Eduardo Barbosa,Cruzeiro,2019,4,31,10,0
+Caio Oliveira,Cruzeiro,2019,11,5,6,2
+Gabriel Lima,Cruzeiro,2019,14,31,5,0
+Arthur Nascimento,Cruzeiro,2019,20,15,6,0
+Bernardo Costa,Cruzeiro,2019,4,32,10,0
+Davi Gomes,Cruzeiro,2019,21,27,7,0
+Enzo Moreira,Cruzeiro,2019,6,8,10,0
+Heitor Santos,Cruzeiro,2019,6,22,1,0
+Murilo Ribeiro,Cruzeiro,2019,9,33,7,0
+Nicolas Mendes,Cruzeiro,2019,9,7,2,0
+Samuel Pereira,Cruzeiro,2019,18,15,10,0
+Vinicius Carvalho,Cruzeiro,2019,11,20,8,1
+Paulo Martins,Cruzeiro,2020,22,19,2,1
+Vitor Silva,Cruzeiro,2020,21,30,7,0
+Renato Ferreira,Cruzeiro,2020,10,10,2,1
+Eduardo Araujo,Cruzeiro,2020,18,12,6,0
+Caio Souza,Cruzeiro,2020,20,17,4,1
+Gabriel Rodrigues,Cruzeiro,2020,13,19,4,0
+Arthur Barbosa,Cruzeiro,2020,17,5,1,1
+Bernardo Oliveira,Cruzeiro,2020,11,17,9,1
+Davi Lima,Cruzeiro,2020,11,16,7,0
+Enzo Nascimento,Cruzeiro,2020,12,17,4,0
+Heitor Costa,Cruzeiro,2020,16,20,9,0
+Murilo Gomes,Cruzeiro,2020,5,3,0,1
+Nicolas Moreira,Cruzeiro,2020,17,34,8,1
+Samuel Santos,Cruzeiro,2020,19,4,0,0
+Vinicius Ribeiro,Cruzeiro,2020,18,22,3,0
+Joao Mendes,Cruzeiro,2020,13,26,0,0
+Pedro Pereira,Cruzeiro,2020,20,35,6,0
+Carlos Carvalho,Cruzeiro,2020,1,5,2,0
+Eduardo Martins,Cruzeiro,2021,10,9,1,3
+Caio Silva,Cruzeiro,2021,21,25,10,0
+Gabriel Ferreira,Cruzeiro,2021,7,23,3,0
+Arthur Araujo,Cruzeiro,2021,18,20,1,1
+Bernardo Souza,Cruzeiro,2021,12,27,8,0
+Davi Rodrigues,Cruzeiro,2021,18,30,1,0
+Enzo Barbosa,Cruzeiro,2021,11,20,7,0
+Heitor Oliveira,Cruzeiro,2021,0,30,2,0
+Murilo Lima,Cruzeiro,2021,15,5,6,0
+Nicolas Nascimento,Cruzeiro,2021,7,10,5,1
+Samuel Costa,Cruzeiro,2021,15,18,6,0
+Vinicius Gomes,Cruzeiro,2021,8,21,1,0
+Joao Moreira,Cruzeiro,2021,14,5,9,0
+Pedro Santos,Cruzeiro,2021,12,11,2,0
+Carlos Ribeiro,Cruzeiro,2021,1,7,3,0
+Lucas Mendes,Cruzeiro,2021,2,9,0,1
+Rafael Pereira,Cruzeiro,2021,22,29,0,0
+Marcos Carvalho,Cruzeiro,2021,1,10,8,0
+Arthur Martins,Cruzeiro,2022,19,13,4,0
+Bernardo Silva,Cruzeiro,2022,7,28,7,0
+Davi Ferreira,Cruzeiro,2022,5,35,10,0
+Enzo Araujo,Cruzeiro,2022,13,17,2,0
+Heitor Souza,Cruzeiro,2022,17,12,1,0
+Murilo Rodrigues,Cruzeiro,2022,18,13,4,0
+Nicolas Barbosa,Cruzeiro,2022,14,11,2,0
+Samuel Oliveira,Cruzeiro,2022,15,5,6,1
+Vinicius Lima,Cruzeiro,2022,0,5,1,1
+Joao Nascimento,Cruzeiro,2022,16,29,6,1
+Pedro Costa,Cruzeiro,2022,20,35,3,0
+Carlos Gomes,Cruzeiro,2022,16,28,10,0
+Lucas Moreira,Cruzeiro,2022,17,19,5,0
+Rafael Santos,Cruzeiro,2022,18,27,8,0
+Marcos Ribeiro,Cruzeiro,2022,3,17,9,1
+Bruno Mendes,Cruzeiro,2022,18,34,3,0
+Felipe Pereira,Cruzeiro,2022,10,25,9,0
+Diego Carvalho,Cruzeiro,2022,12,10,6,1
+Enzo Martins,Cruzeiro,2023,19,24,6,2
+Heitor Silva,Cruzeiro,2023,16,13,5,1
+Murilo Ferreira,Cruzeiro,2023,4,11,9,1
+Nicolas Araujo,Cruzeiro,2023,16,14,0,1
+Samuel Souza,Cruzeiro,2023,1,33,7,1
+Vinicius Rodrigues,Cruzeiro,2023,9,33,1,1
+Joao Barbosa,Cruzeiro,2023,22,21,5,0
+Pedro Oliveira,Cruzeiro,2023,4,21,2,0
+Carlos Lima,Cruzeiro,2023,14,29,0,0
+Lucas Nascimento,Cruzeiro,2023,9,27,2,0
+Rafael Costa,Cruzeiro,2023,15,25,5,0
+Marcos Gomes,Cruzeiro,2023,1,17,1,0
+Bruno Moreira,Cruzeiro,2023,10,30,3,1
+Felipe Santos,Cruzeiro,2023,12,17,0,0
+Diego Ribeiro,Cruzeiro,2023,17,32,5,0
+Andre Mendes,Cruzeiro,2023,2,32,0,2
+Leo Pereira,Cruzeiro,2023,13,26,0,0
+Gustavo Carvalho,Cruzeiro,2023,19,33,3,1
+Nicolas Martins,Cruzeiro,2024,2,24,8,0
+Samuel Silva,Cruzeiro,2024,9,23,5,0
+Vinicius Ferreira,Cruzeiro,2024,5,25,10,1
+Joao Araujo,Cruzeiro,2024,21,32,4,1
+Pedro Souza,Cruzeiro,2024,7,33,9,0
+Carlos Rodrigues,Cruzeiro,2024,14,31,10,0
+Lucas Barbosa,Cruzeiro,2024,14,10,5,0
+Rafael Oliveira,Cruzeiro,2024,13,7,8,0
+Marcos Lima,Cruzeiro,2024,12,15,0,0
+Bruno Nascimento,Cruzeiro,2024,22,15,4,1
+Felipe Costa,Cruzeiro,2024,1,30,10,0
+Diego Gomes,Cruzeiro,2024,15,3,3,2
+Andre Moreira,Cruzeiro,2024,22,31,7,0
+Leo Santos,Cruzeiro,2024,10,17,8,0
+Gustavo Ribeiro,Cruzeiro,2024,15,21,6,1
+Thiago Mendes,Cruzeiro,2024,1,9,3,0
+Henrique Pereira,Cruzeiro,2024,3,29,6,1
+Mateus Carvalho,Cruzeiro,2024,11,8,10,1
